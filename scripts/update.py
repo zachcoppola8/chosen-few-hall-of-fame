@@ -13,6 +13,16 @@ def fetch(path,filename):
             if i==2: raise
             time.sleep(2**i)
 
+# Player name lookup is optional: a failed lookup never prevents statistics refresh.
+try:
+    players=fetch('players/nfl','nfl_players')
+except Exception as exc:
+    print(f'Player directory unavailable: {exc}')
+    players={}
+def player_name(pid):
+    p=players.get(str(pid),{})
+    return p.get('full_name') or ' '.join(filter(None,[p.get('first_name'),p.get('last_name')])).strip() or str(pid)
+
 def collect(id):
     def get(endpoint=''):
         return fetch('league/'+id+('/'+endpoint if endpoint else ''),id+'_'+(endpoint.replace('/','_week') if endpoint else 'league'))
@@ -20,7 +30,7 @@ def collect(id):
     for r in rosters:
         rid=r['roster_id']; u=users.get(r['owner_id'],{}); s=r['settings']; names=config['founding_names'] if id==config['league_ids'][0] else {}
         managers.append(dict(id=rid,name=names.get(str(rid),u.get('display_name',f'Team {rid}')),team=(u.get('metadata') or {}).get('team_name',f'Team {rid}').strip(),potential=s.get('ppts',0)+s.get('ppts_decimal',0)/100,official=[s.get('wins',0),s.get('losses',0),s.get('ties',0)]))
-    final=min(18,int(settings.get('last_scored_leg') or 0)); start=int(settings.get('playoff_week_start') or 15); games=[]; tx=[]; weeks=[]
+    final=min(18,int(settings.get('last_scored_leg') or 0)); start=int(settings.get('playoff_week_start') or 15); games=[]; tx=[]; weeks=[]; starter_totals=collections.defaultdict(dict)
     for w in range(1,final+1):
         rows=get(f'matchups/{w}'); groups=collections.defaultdict(list)
         for r in rows:
@@ -28,6 +38,14 @@ def collect(id):
         scores={str(r['roster_id']):r['custom_points'] if r.get('custom_points') is not None else r['points'] for r in rows}
         if w<start and (len(scores)!=len(managers) or len(groups)*2!=len(managers)): raise ValueError(f'Incomplete regular week {w}')
         weeks.append(dict(week=w,scores=scores))
+        # Only regular-season production counts in the season MVP.
+        if w<start:
+            for row in rows:
+                for pid, pts in zip(row.get('starters') or [],row.get('starters_points') or []):
+                    if not pid or str(pid)=='0' or pts is None: continue
+                    pid=str(pid)
+                    entry=starter_totals[row['roster_id']].setdefault(pid,{'player':player_name(pid),'points':0,'starts':0})
+                    entry['points']+=pts; entry['starts']+=1
         for pair in groups.values():
             if len(pair)!=2: raise ValueError(f'Invalid matchup week {w}')
             a,b=[r['roster_id'] for r in pair]; games.append(dict(week=w,a=a,b=b,sa=scores[str(a)],sb=scores[str(b)],phase='regular' if w<start else 'postseason'))
@@ -52,7 +70,13 @@ def collect(id):
             if k in streaks: streaks[k]=max(streaks[k],run)
         expected=(ap+at/2)/max(1,len(managers)-1); pf=round(sum(vals),2)
         m.update(wins=wins,losses=losses,ties=ties,pf=pf,pa=round(sum(b for a,b in own),2),ppg=round(statistics.mean(vals),2) if vals else 0,high=max(vals,default=0),low=min(vals,default=0),sd=round(statistics.pstdev(vals),2) if vals else 0,allplay=ap,allplay_ties=at,expected=round(expected,2),luck=round(wins+ties/2-expected,2),efficiency=round(100*pf/m['potential'],2) if m['potential'] else None,streaks=streaks,close=[sum(0<a-b<=5 for a,b in own),sum(0<b-a<=5 for a,b in own)],transactions=dict(collections.Counter(t['type'] for t in tx if rid in t['rosters'])))
-    return season,dict(id=id,final_week=final,playoff_start=start,managers=managers,games=games,transactions=tx,drafts=drafts,bracket=bracket,champion=champion)
+    extras={}
+    for rid, entries in starter_totals.items():
+        extras[str(rid)]=sorted([dict(player_id=pid,player=e['player'],points=round(e['points'],2),starts=e['starts']) for pid,e in entries.items()],key=lambda e:-e['points'])
+    player_ids={pid for t in tx for field in ('adds','drops') for pid in (t.get(field) or {})}
+    # Do not put the full NFL directory or Sleeper account metadata in the public archive.
+    player_names={pid:player_name(pid) for pid in player_ids}
+    return season,dict(starter_totals=extras,player_names=player_names,id=id,final_week=final,playoff_start=start,managers=managers,games=games,transactions=tx,drafts=drafts,bracket=bracket,champion=champion)
 for id in config['league_ids']:
     season,data=collect(id)
     if season in old['seasons'] and old['seasons'][season]['final_week']>data['final_week']: raise ValueError('Refusing to replace newer archive')
