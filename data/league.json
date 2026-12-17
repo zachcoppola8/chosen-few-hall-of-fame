@@ -1,0 +1,4131 @@
+{
+  "seasons": {
+    "2026": {
+      "id": "1395149450673930240",
+      "final_week": 14,
+      "playoff_start": 15,
+      "managers": [
+        {
+          "id": 1,
+          "name": "Zach",
+          "team": "Your Grace",
+          "potential": 2427.4,
+          "official": [
+            11,
+            3,
+            0
+          ],
+          "wins": 11,
+          "losses": 3,
+          "ties": 0,
+          "pf": 2111.16,
+          "pa": 1806.06,
+          "ppg": 150.8,
+          "high": 187.02,
+          "low": 105.48,
+          "sd": 21.92,
+          "allplay": 83,
+          "allplay_ties": 0,
+          "expected": 9.22,
+          "luck": 1.78,
+          "efficiency": 86.97,
+          "streaks": {
+            "W": 8,
+            "L": 1
+          },
+          "close": [
+            0,
+            1
+          ],
+          "transactions": {
+            "waiver": 8,
+            "free_agent": 5,
+            "trade": 3
+          }
+        },
+        {
+          "id": 2,
+          "name": "Eli",
+          "team": "Shough me off",
+          "potential": 1997.54,
+          "official": [
+            6,
+            8,
+            0
+          ],
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "pf": 1701.44,
+          "pa": 1954.3,
+          "ppg": 121.53,
+          "high": 166.2,
+          "low": 90.08,
+          "sd": 22.88,
+          "allplay": 47,
+          "allplay_ties": 0,
+          "expected": 5.22,
+          "luck": 0.78,
+          "efficiency": 85.18,
+          "streaks": {
+            "W": 2,
+            "L": 3
+          },
+          "close": [
+            1,
+            1
+          ],
+          "transactions": {
+            "waiver": 8,
+            "free_agent": 12,
+            "trade": 3
+          }
+        },
+        {
+          "id": 3,
+          "name": "Stephen",
+          "team": "Tank for tua",
+          "potential": 2090.24,
+          "official": [
+            6,
+            8,
+            0
+          ],
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "pf": 1805.98,
+          "pa": 1768.3,
+          "ppg": 129.0,
+          "high": 193.4,
+          "low": 68.22,
+          "sd": 34.5,
+          "allplay": 53,
+          "allplay_ties": 0,
+          "expected": 5.89,
+          "luck": 0.11,
+          "efficiency": 86.4,
+          "streaks": {
+            "W": 3,
+            "L": 3
+          },
+          "close": [
+            1,
+            1
+          ],
+          "transactions": {
+            "waiver": 11,
+            "free_agent": 14,
+            "trade": 2
+          }
+        },
+        {
+          "id": 4,
+          "name": "Bailey",
+          "team": "Chase\u2019n Toxicity",
+          "potential": 2391.94,
+          "official": [
+            9,
+            5,
+            0
+          ],
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "pf": 2082.82,
+          "pa": 1850.06,
+          "ppg": 148.77,
+          "high": 213.02,
+          "low": 109.54,
+          "sd": 28.64,
+          "allplay": 88,
+          "allplay_ties": 0,
+          "expected": 9.78,
+          "luck": -0.78,
+          "efficiency": 87.08,
+          "streaks": {
+            "W": 7,
+            "L": 3
+          },
+          "close": [
+            0,
+            1
+          ],
+          "transactions": {
+            "free_agent": 2,
+            "waiver": 1,
+            "trade": 1
+          }
+        },
+        {
+          "id": 5,
+          "name": "Nick",
+          "team": "Crazy Aces",
+          "potential": 1846.8,
+          "official": [
+            5,
+            9,
+            0
+          ],
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pf": 1638.64,
+          "pa": 1955.78,
+          "ppg": 117.05,
+          "high": 146.68,
+          "low": 45.64,
+          "sd": 24.12,
+          "allplay": 46,
+          "allplay_ties": 0,
+          "expected": 5.11,
+          "luck": -0.11,
+          "efficiency": 88.73,
+          "streaks": {
+            "W": 2,
+            "L": 4
+          },
+          "close": [
+            0,
+            2
+          ],
+          "transactions": {
+            "free_agent": 12,
+            "waiver": 4,
+            "trade": 2
+          }
+        },
+        {
+          "id": 6,
+          "name": "Jake",
+          "team": "The Lamartrix",
+          "potential": 2150.7,
+          "official": [
+            7,
+            7,
+            0
+          ],
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "pf": 1854.98,
+          "pa": 1756.76,
+          "ppg": 132.5,
+          "high": 188.62,
+          "low": 96.12,
+          "sd": 25.01,
+          "allplay": 64,
+          "allplay_ties": 0,
+          "expected": 7.11,
+          "luck": -0.11,
+          "efficiency": 86.25,
+          "streaks": {
+            "W": 2,
+            "L": 4
+          },
+          "close": [
+            2,
+            1
+          ],
+          "transactions": {
+            "waiver": 2,
+            "free_agent": 3
+          }
+        },
+        {
+          "id": 7,
+          "name": "Sam",
+          "team": "Larson Fivers",
+          "potential": 2207.52,
+          "official": [
+            9,
+            5,
+            0
+          ],
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "pf": 2016.24,
+          "pa": 1952.38,
+          "ppg": 144.02,
+          "high": 182.78,
+          "low": 85.2,
+          "sd": 23.75,
+          "allplay": 78,
+          "allplay_ties": 0,
+          "expected": 8.67,
+          "luck": 0.33,
+          "efficiency": 91.34,
+          "streaks": {
+            "W": 3,
+            "L": 1
+          },
+          "close": [
+            2,
+            0
+          ],
+          "transactions": {
+            "free_agent": 8,
+            "waiver": 1
+          }
+        },
+        {
+          "id": 8,
+          "name": "Quan",
+          "team": "Bijan Mustard",
+          "potential": 2241.4,
+          "official": [
+            6,
+            8,
+            0
+          ],
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "pf": 1957.82,
+          "pa": 1893.22,
+          "ppg": 139.84,
+          "high": 179.26,
+          "low": 101.6,
+          "sd": 25.33,
+          "allplay": 73,
+          "allplay_ties": 0,
+          "expected": 8.11,
+          "luck": -2.11,
+          "efficiency": 87.35,
+          "streaks": {
+            "W": 3,
+            "L": 6
+          },
+          "close": [
+            0,
+            1
+          ],
+          "transactions": {
+            "waiver": 2,
+            "free_agent": 11,
+            "trade": 2
+          }
+        },
+        {
+          "id": 9,
+          "name": "Chase",
+          "team": "Bucked Up Dynasty",
+          "potential": 2045.0,
+          "official": [
+            7,
+            7,
+            0
+          ],
+          "wins": 7,
+          "losses": 7,
+          "ties": 0,
+          "pf": 1765.14,
+          "pa": 1812.88,
+          "ppg": 126.08,
+          "high": 158.92,
+          "low": 85.92,
+          "sd": 24.04,
+          "allplay": 55,
+          "allplay_ties": 0,
+          "expected": 6.11,
+          "luck": 0.89,
+          "efficiency": 86.31,
+          "streaks": {
+            "W": 4,
+            "L": 4
+          },
+          "close": [
+            2,
+            0
+          ],
+          "transactions": {
+            "free_agent": 3,
+            "trade": 1,
+            "waiver": 2
+          }
+        },
+        {
+          "id": 10,
+          "name": "Luke",
+          "team": "Team 10",
+          "potential": 2020.58,
+          "official": [
+            4,
+            10,
+            0
+          ],
+          "wins": 4,
+          "losses": 10,
+          "ties": 0,
+          "pf": 1648.8,
+          "pa": 1833.28,
+          "ppg": 117.77,
+          "high": 164.5,
+          "low": 77.58,
+          "sd": 25.03,
+          "allplay": 43,
+          "allplay_ties": 0,
+          "expected": 4.78,
+          "luck": -0.78,
+          "efficiency": 81.6,
+          "streaks": {
+            "W": 1,
+            "L": 5
+          },
+          "close": [
+            1,
+            1
+          ],
+          "transactions": {
+            "free_agent": 1
+          }
+        }
+      ],
+      "games": [
+        {
+          "week": 1,
+          "a": 1,
+          "b": 9,
+          "sa": 145.74,
+          "sb": 158.28,
+          "phase": "regular"
+        },
+        {
+          "week": 1,
+          "a": 2,
+          "b": 8,
+          "sa": 164.5,
+          "sb": 179.26,
+          "phase": "regular"
+        },
+        {
+          "week": 1,
+          "a": 3,
+          "b": 6,
+          "sa": 103.26,
+          "sb": 106.62,
+          "phase": "regular"
+        },
+        {
+          "week": 1,
+          "a": 4,
+          "b": 5,
+          "sa": 141.36,
+          "sb": 146.68,
+          "phase": "regular"
+        },
+        {
+          "week": 1,
+          "a": 7,
+          "b": 10,
+          "sa": 134.02,
+          "sb": 148.22,
+          "phase": "regular"
+        },
+        {
+          "week": 2,
+          "a": 1,
+          "b": 10,
+          "sa": 155.2,
+          "sb": 127.9,
+          "phase": "regular"
+        },
+        {
+          "week": 2,
+          "a": 2,
+          "b": 6,
+          "sa": 129.24,
+          "sb": 122.14,
+          "phase": "regular"
+        },
+        {
+          "week": 2,
+          "a": 3,
+          "b": 9,
+          "sa": 110.9,
+          "sb": 117.1,
+          "phase": "regular"
+        },
+        {
+          "week": 2,
+          "a": 4,
+          "b": 7,
+          "sa": 154.36,
+          "sb": 155.04,
+          "phase": "regular"
+        },
+        {
+          "week": 2,
+          "a": 5,
+          "b": 8,
+          "sa": 45.64,
+          "sb": 160.34,
+          "phase": "regular"
+        },
+        {
+          "week": 3,
+          "a": 1,
+          "b": 4,
+          "sa": 164.12,
+          "sb": 132.26,
+          "phase": "regular"
+        },
+        {
+          "week": 3,
+          "a": 2,
+          "b": 3,
+          "sa": 113.84,
+          "sb": 98.74,
+          "phase": "regular"
+        },
+        {
+          "week": 3,
+          "a": 5,
+          "b": 6,
+          "sa": 132.14,
+          "sb": 188.62,
+          "phase": "regular"
+        },
+        {
+          "week": 3,
+          "a": 7,
+          "b": 8,
+          "sa": 121.24,
+          "sb": 168.18,
+          "phase": "regular"
+        },
+        {
+          "week": 3,
+          "a": 9,
+          "b": 10,
+          "sa": 143.88,
+          "sb": 107.7,
+          "phase": "regular"
+        },
+        {
+          "week": 4,
+          "a": 1,
+          "b": 8,
+          "sa": 180.78,
+          "sb": 170.4,
+          "phase": "regular"
+        },
+        {
+          "week": 4,
+          "a": 2,
+          "b": 9,
+          "sa": 103.22,
+          "sb": 107.44,
+          "phase": "regular"
+        },
+        {
+          "week": 4,
+          "a": 3,
+          "b": 5,
+          "sa": 193.4,
+          "sb": 121.48,
+          "phase": "regular"
+        },
+        {
+          "week": 4,
+          "a": 4,
+          "b": 10,
+          "sa": 109.54,
+          "sb": 87.28,
+          "phase": "regular"
+        },
+        {
+          "week": 4,
+          "a": 6,
+          "b": 7,
+          "sa": 145.84,
+          "sb": 173.48,
+          "phase": "regular"
+        },
+        {
+          "week": 5,
+          "a": 1,
+          "b": 6,
+          "sa": 114.62,
+          "sb": 169.06,
+          "phase": "regular"
+        },
+        {
+          "week": 5,
+          "a": 2,
+          "b": 5,
+          "sa": 115.38,
+          "sb": 115.08,
+          "phase": "regular"
+        },
+        {
+          "week": 5,
+          "a": 3,
+          "b": 7,
+          "sa": 114.74,
+          "sb": 150.26,
+          "phase": "regular"
+        },
+        {
+          "week": 5,
+          "a": 4,
+          "b": 9,
+          "sa": 166.16,
+          "sb": 118.88,
+          "phase": "regular"
+        },
+        {
+          "week": 5,
+          "a": 8,
+          "b": 10,
+          "sa": 161.84,
+          "sb": 136.94,
+          "phase": "regular"
+        },
+        {
+          "week": 6,
+          "a": 1,
+          "b": 3,
+          "sa": 147.76,
+          "sb": 97.34,
+          "phase": "regular"
+        },
+        {
+          "week": 6,
+          "a": 2,
+          "b": 7,
+          "sa": 166.2,
+          "sb": 126.3,
+          "phase": "regular"
+        },
+        {
+          "week": 6,
+          "a": 4,
+          "b": 8,
+          "sa": 113.76,
+          "sb": 103.6,
+          "phase": "regular"
+        },
+        {
+          "week": 6,
+          "a": 5,
+          "b": 9,
+          "sa": 115.62,
+          "sb": 92.22,
+          "phase": "regular"
+        },
+        {
+          "week": 6,
+          "a": 6,
+          "b": 10,
+          "sa": 125.72,
+          "sb": 129.36,
+          "phase": "regular"
+        },
+        {
+          "week": 7,
+          "a": 1,
+          "b": 2,
+          "sa": 139.72,
+          "sb": 104.56,
+          "phase": "regular"
+        },
+        {
+          "week": 7,
+          "a": 3,
+          "b": 10,
+          "sa": 140.16,
+          "sb": 107.72,
+          "phase": "regular"
+        },
+        {
+          "week": 7,
+          "a": 4,
+          "b": 6,
+          "sa": 152.3,
+          "sb": 144.0,
+          "phase": "regular"
+        },
+        {
+          "week": 7,
+          "a": 5,
+          "b": 7,
+          "sa": 143.22,
+          "sb": 147.68,
+          "phase": "regular"
+        },
+        {
+          "week": 7,
+          "a": 8,
+          "b": 9,
+          "sa": 152.04,
+          "sb": 123.28,
+          "phase": "regular"
+        },
+        {
+          "week": 8,
+          "a": 1,
+          "b": 5,
+          "sa": 139.14,
+          "sb": 115.48,
+          "phase": "regular"
+        },
+        {
+          "week": 8,
+          "a": 2,
+          "b": 10,
+          "sa": 97.68,
+          "sb": 164.5,
+          "phase": "regular"
+        },
+        {
+          "week": 8,
+          "a": 3,
+          "b": 4,
+          "sa": 136.02,
+          "sb": 165.28,
+          "phase": "regular"
+        },
+        {
+          "week": 8,
+          "a": 6,
+          "b": 8,
+          "sa": 127.98,
+          "sb": 134.22,
+          "phase": "regular"
+        },
+        {
+          "week": 8,
+          "a": 7,
+          "b": 9,
+          "sa": 130.68,
+          "sb": 121.48,
+          "phase": "regular"
+        },
+        {
+          "week": 9,
+          "a": 1,
+          "b": 7,
+          "sa": 157.54,
+          "sb": 135.2,
+          "phase": "regular"
+        },
+        {
+          "week": 9,
+          "a": 2,
+          "b": 4,
+          "sa": 90.08,
+          "sb": 182.82,
+          "phase": "regular"
+        },
+        {
+          "week": 9,
+          "a": 3,
+          "b": 8,
+          "sa": 135.7,
+          "sb": 131.94,
+          "phase": "regular"
+        },
+        {
+          "week": 9,
+          "a": 5,
+          "b": 10,
+          "sa": 95.52,
+          "sb": 77.58,
+          "phase": "regular"
+        },
+        {
+          "week": 9,
+          "a": 6,
+          "b": 9,
+          "sa": 115.54,
+          "sb": 151.06,
+          "phase": "regular"
+        },
+        {
+          "week": 10,
+          "a": 1,
+          "b": 9,
+          "sa": 187.02,
+          "sb": 144.24,
+          "phase": "regular"
+        },
+        {
+          "week": 10,
+          "a": 2,
+          "b": 8,
+          "sa": 137.96,
+          "sb": 117.1,
+          "phase": "regular"
+        },
+        {
+          "week": 10,
+          "a": 3,
+          "b": 6,
+          "sa": 68.22,
+          "sb": 143.58,
+          "phase": "regular"
+        },
+        {
+          "week": 10,
+          "a": 4,
+          "b": 5,
+          "sa": 213.02,
+          "sb": 125.62,
+          "phase": "regular"
+        },
+        {
+          "week": 10,
+          "a": 7,
+          "b": 10,
+          "sa": 165.88,
+          "sb": 110.2,
+          "phase": "regular"
+        },
+        {
+          "week": 11,
+          "a": 1,
+          "b": 10,
+          "sa": 151.22,
+          "sb": 116.1,
+          "phase": "regular"
+        },
+        {
+          "week": 11,
+          "a": 2,
+          "b": 6,
+          "sa": 139.52,
+          "sb": 150.24,
+          "phase": "regular"
+        },
+        {
+          "week": 11,
+          "a": 3,
+          "b": 9,
+          "sa": 110.34,
+          "sb": 85.92,
+          "phase": "regular"
+        },
+        {
+          "week": 11,
+          "a": 4,
+          "b": 7,
+          "sa": 133.4,
+          "sb": 151.48,
+          "phase": "regular"
+        },
+        {
+          "week": 11,
+          "a": 5,
+          "b": 8,
+          "sa": 125.72,
+          "sb": 106.36,
+          "phase": "regular"
+        },
+        {
+          "week": 12,
+          "a": 1,
+          "b": 4,
+          "sa": 175.4,
+          "sb": 127.84,
+          "phase": "regular"
+        },
+        {
+          "week": 12,
+          "a": 2,
+          "b": 3,
+          "sa": 113.54,
+          "sb": 191.88,
+          "phase": "regular"
+        },
+        {
+          "week": 12,
+          "a": 5,
+          "b": 6,
+          "sa": 138.66,
+          "sb": 96.12,
+          "phase": "regular"
+        },
+        {
+          "week": 12,
+          "a": 7,
+          "b": 8,
+          "sa": 182.78,
+          "sb": 128.66,
+          "phase": "regular"
+        },
+        {
+          "week": 12,
+          "a": 9,
+          "b": 10,
+          "sa": 94.88,
+          "sb": 92.84,
+          "phase": "regular"
+        },
+        {
+          "week": 13,
+          "a": 1,
+          "b": 8,
+          "sa": 147.42,
+          "sb": 101.6,
+          "phase": "regular"
+        },
+        {
+          "week": 13,
+          "a": 2,
+          "b": 9,
+          "sa": 99.82,
+          "sb": 147.56,
+          "phase": "regular"
+        },
+        {
+          "week": 13,
+          "a": 3,
+          "b": 5,
+          "sa": 158.66,
+          "sb": 106.26,
+          "phase": "regular"
+        },
+        {
+          "week": 13,
+          "a": 4,
+          "b": 10,
+          "sa": 115.46,
+          "sb": 92.94,
+          "phase": "regular"
+        },
+        {
+          "week": 13,
+          "a": 6,
+          "b": 7,
+          "sa": 113.72,
+          "sb": 85.2,
+          "phase": "regular"
+        },
+        {
+          "week": 14,
+          "a": 1,
+          "b": 6,
+          "sa": 105.48,
+          "sb": 105.8,
+          "phase": "regular"
+        },
+        {
+          "week": 14,
+          "a": 2,
+          "b": 5,
+          "sa": 125.9,
+          "sb": 111.52,
+          "phase": "regular"
+        },
+        {
+          "week": 14,
+          "a": 3,
+          "b": 7,
+          "sa": 146.62,
+          "sb": 157.0,
+          "phase": "regular"
+        },
+        {
+          "week": 14,
+          "a": 4,
+          "b": 9,
+          "sa": 175.26,
+          "sb": 158.92,
+          "phase": "regular"
+        },
+        {
+          "week": 14,
+          "a": 8,
+          "b": 10,
+          "sa": 142.28,
+          "sb": 149.52,
+          "phase": "regular"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "1405616437862645760",
+          "week": 1,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "3634": 3
+          },
+          "drops": {
+            "13349": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1405616307344244736",
+          "week": 1,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "13414": 3
+          },
+          "drops": {
+            "12535": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1405575541414768640",
+          "week": 1,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "4177": 1
+          },
+          "drops": {
+            "13413": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1405541019994411008",
+          "week": 1,
+          "type": "waiver",
+          "rosters": [
+            6
+          ],
+          "adds": {
+            "96": 6
+          },
+          "drops": {
+            "13269": 6
+          },
+          "picks": []
+        },
+        {
+          "id": "1405525474406379520",
+          "week": 1,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "9486": 2
+          },
+          "drops": {
+            "2078": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1403617550075514880",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "1373": 1
+          },
+          "drops": {
+            "12509": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1401385810778988544",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "11834": 1
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1401385188595875840",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "11610": 1
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1400336098806239232",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "13296": 5
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1400178422826733568",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "2078": 2
+          },
+          "drops": {
+            "4035": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1400014771306119168",
+          "week": 1,
+          "type": "waiver",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "5870": 8
+          },
+          "drops": {
+            "6768": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1400013159518973965",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "6768": 8
+          },
+          "drops": {
+            "96": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1400010552767475712",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "8800": 8
+          },
+          "drops": {
+            "11655": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1400010283098886144",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "96": 8
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1400010088835465216",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": null,
+          "drops": {
+            "5870": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1400008485302718464",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            4
+          ],
+          "adds": {
+            "10213": 4
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1400008398329634816",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            4
+          ],
+          "adds": null,
+          "drops": {
+            "8205": 4
+          },
+          "picks": []
+        },
+        {
+          "id": "1400007506230566912",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "11638": 5
+          },
+          "drops": {
+            "13405": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1400002020324159488",
+          "week": 1,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "11581": 3
+          },
+          "drops": {
+            "12524": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1408302611244863488",
+          "week": 2,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "7571": 1
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1408300184131190784",
+          "week": 2,
+          "type": "free_agent",
+          "rosters": [
+            9
+          ],
+          "adds": null,
+          "drops": {
+            "3257": 9
+          },
+          "picks": []
+        },
+        {
+          "id": "1408298966533017600",
+          "week": 2,
+          "type": "trade",
+          "rosters": [
+            1,
+            3
+          ],
+          "adds": {
+            "12507": 3,
+            "6786": 1
+          },
+          "drops": {
+            "12507": 1,
+            "6786": 3
+          },
+          "picks": [
+            {
+              "round": 1,
+              "league_id": null,
+              "season": "2027",
+              "roster_id": 1,
+              "owner_id": 3,
+              "previous_owner_id": 1
+            }
+          ]
+        },
+        {
+          "id": "1408298183259340800",
+          "week": 2,
+          "type": "trade",
+          "rosters": [
+            1,
+            9
+          ],
+          "adds": {
+            "11563": 9,
+            "11834": 9,
+            "13287": 1
+          },
+          "drops": {
+            "11563": 1,
+            "11834": 1,
+            "13287": 9
+          },
+          "picks": []
+        },
+        {
+          "id": "1407502944596672512",
+          "week": 2,
+          "type": "waiver",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "1166": 5
+          },
+          "drops": {
+            "3161": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1406510879578570752",
+          "week": 2,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "11637": 3
+          },
+          "drops": {
+            "13337": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1406459732075552768",
+          "week": 2,
+          "type": "trade",
+          "rosters": [
+            1,
+            8
+          ],
+          "adds": {
+            "13311": 8,
+            "5927": 1
+          },
+          "drops": {
+            "13311": 1,
+            "5927": 8
+          },
+          "picks": [
+            {
+              "round": 3,
+              "league_id": null,
+              "season": "2027",
+              "roster_id": 1,
+              "owner_id": 8,
+              "previous_owner_id": 1
+            }
+          ]
+        },
+        {
+          "id": "1406443327057883136",
+          "week": 2,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "12472": 7
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1406073727795335168",
+          "week": 2,
+          "type": "waiver",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "13269": 5
+          },
+          "drops": {
+            "8210": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1406073643284418560",
+          "week": 2,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "3161": 5
+          },
+          "drops": {
+            "8180": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1406070372071227392",
+          "week": 2,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "12492": 2
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1410812731161899008",
+          "week": 3,
+          "type": "waiver",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "12495": 5
+          },
+          "drops": {
+            "11435": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1410727185928450048",
+          "week": 3,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "4035": 1
+          },
+          "drops": {
+            "8676": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1410682398705823744",
+          "week": 3,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "3321": 3
+          },
+          "drops": {
+            "11637": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1410493976603066368",
+          "week": 3,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "3634": 3
+          },
+          "drops": {
+            "13337": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1410045653429608448",
+          "week": 3,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "2307": 3
+          },
+          "drops": {
+            "5854": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1409644535180509184",
+          "week": 3,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "10218": 7
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1408521565183778816",
+          "week": 3,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "13337": 3
+          },
+          "drops": {
+            "3634": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1408520783466160128",
+          "week": 3,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "11625": 3
+          },
+          "drops": {
+            "12469": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1408507811209416704",
+          "week": 3,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "5854": 3
+          },
+          "drops": {
+            "13414": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1408485866824830976",
+          "week": 3,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "11435": 5
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1413320614214750208",
+          "week": 4,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "11637": 1
+          },
+          "drops": {
+            "7571": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1413035465937874944",
+          "week": 4,
+          "type": "waiver",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "8154": 8
+          },
+          "drops": {
+            "8800": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1412304280341233664",
+          "week": 4,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "11435": 3
+          },
+          "drops": {
+            "11643": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1412228880017739776",
+          "week": 4,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "11630": 2
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1411763346415329280",
+          "week": 4,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "13425": 3
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1411523657917820928",
+          "week": 4,
+          "type": "waiver",
+          "rosters": [
+            9
+          ],
+          "adds": {
+            "11581": 9
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1411058950308130816",
+          "week": 4,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "3257": 3
+          },
+          "drops": {
+            "9754": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1411001303143829504",
+          "week": 4,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "11643": 3
+          },
+          "drops": {
+            "11581": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1415904793624330240",
+          "week": 5,
+          "type": "waiver",
+          "rosters": [
+            4
+          ],
+          "adds": {
+            "9757": 4
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1415889070499913728",
+          "week": 5,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "9501": 3
+          },
+          "drops": {
+            "2307": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1415888954309238784",
+          "week": 5,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "12542": 3
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1415856478883000320",
+          "week": 5,
+          "type": "waiver",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "4454": 5
+          },
+          "drops": {
+            "12718": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1415714071130509312",
+          "week": 5,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": null,
+          "drops": {
+            "13264": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1415692597623529472",
+          "week": 5,
+          "type": "trade",
+          "rosters": [
+            2,
+            3
+          ],
+          "adds": {
+            "11584": 3,
+            "12514": 2,
+            "8150": 2,
+            "9228": 3
+          },
+          "drops": {
+            "11584": 2,
+            "12514": 3,
+            "8150": 3,
+            "9228": 2
+          },
+          "picks": [
+            {
+              "round": 1,
+              "league_id": null,
+              "season": "2027",
+              "roster_id": 2,
+              "owner_id": 3,
+              "previous_owner_id": 2
+            }
+          ]
+        },
+        {
+          "id": "1415517551630225408",
+          "week": 5,
+          "type": "waiver",
+          "rosters": [
+            9
+          ],
+          "adds": {
+            "4017": 9
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1415506938497683456",
+          "week": 5,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "12718": 5
+          },
+          "drops": {
+            "10222": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1415149674515402752",
+          "week": 5,
+          "type": "trade",
+          "rosters": [
+            2,
+            4
+          ],
+          "adds": {
+            "10213": 2,
+            "11584": 2,
+            "13274": 2,
+            "7547": 4,
+            "9224": 4
+          },
+          "drops": {
+            "10213": 4,
+            "11584": 4,
+            "13274": 4,
+            "7547": 2,
+            "9224": 2
+          },
+          "picks": [
+            {
+              "round": 2,
+              "league_id": null,
+              "season": "2027",
+              "roster_id": 2,
+              "owner_id": 4,
+              "previous_owner_id": 2
+            }
+          ]
+        },
+        {
+          "id": "1413581471280549888",
+          "week": 5,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "13264": 2
+          },
+          "drops": {
+            "13288": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1417964127636258816",
+          "week": 6,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "11783": 1
+          },
+          "drops": {
+            "4177": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1417855071768657931",
+          "week": 6,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "11439": 2
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1417330222428160000",
+          "week": 6,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": null,
+          "drops": {
+            "9486": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1416526653022072832",
+          "week": 6,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "1479": 8
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1416525935296937984",
+          "week": 6,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "11559": 8
+          },
+          "drops": {
+            "10219": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1416083749791109120",
+          "week": 6,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "8129": 3
+          },
+          "drops": {
+            "13425": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1420482084278943744",
+          "week": 7,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "9482": 2
+          },
+          "drops": {
+            "11655": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1420292428660854784",
+          "week": 7,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "13150": 8
+          },
+          "drops": {
+            "8154": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1420091120506990592",
+          "week": 7,
+          "type": "free_agent",
+          "rosters": [
+            6
+          ],
+          "adds": {
+            "7083": 6
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1419901116274966528",
+          "week": 7,
+          "type": "free_agent",
+          "rosters": [
+            9
+          ],
+          "adds": null,
+          "drops": {
+            "9225": 9
+          },
+          "picks": []
+        },
+        {
+          "id": "1419499680777170944",
+          "week": 7,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "9502": 2
+          },
+          "drops": {
+            "12493": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1419499480620789760",
+          "week": 7,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "12536": 5
+          },
+          "drops": {
+            "11583": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1419470499989164032",
+          "week": 7,
+          "type": "trade",
+          "rosters": [
+            5,
+            8
+          ],
+          "adds": {
+            "1166": 8,
+            "13346": 5
+          },
+          "drops": {
+            "1166": 5,
+            "13346": 8
+          },
+          "picks": [
+            {
+              "round": 3,
+              "league_id": null,
+              "season": "2027",
+              "roster_id": 5,
+              "owner_id": 8,
+              "previous_owner_id": 5
+            }
+          ]
+        },
+        {
+          "id": "1418581638551478272",
+          "week": 7,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "9230": 2
+          },
+          "drops": {
+            "12492": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1418562810895400960",
+          "week": 7,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "11655": 2
+          },
+          "drops": {
+            "11439": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1423331650682499072",
+          "week": 8,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "6011": 2
+          },
+          "drops": {
+            "9230": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1422354802037301248",
+          "week": 8,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "13317": 3
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1422354229355364352",
+          "week": 8,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": null,
+          "drops": {
+            "6819": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1421177315932581888",
+          "week": 8,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "13424": 7
+          },
+          "drops": {
+            "10218": 7
+          },
+          "picks": []
+        },
+        {
+          "id": "1426023720249475072",
+          "week": 9,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "11579": 2
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1426022807023681536",
+          "week": 9,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": null,
+          "drops": {
+            "6011": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1425987732433276928",
+          "week": 9,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "6130": 3
+          },
+          "drops": {
+            "8129": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1425755252581216256",
+          "week": 9,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": null,
+          "drops": {
+            "3634": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1423840348089712640",
+          "week": 9,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "11557": 5
+          },
+          "drops": {
+            "4454": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1423804866806992896",
+          "week": 9,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "4993": 8
+          },
+          "drops": {
+            "13150": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1423799804764356623",
+          "week": 9,
+          "type": "free_agent",
+          "rosters": [
+            6
+          ],
+          "adds": {
+            "11565": 6
+          },
+          "drops": {
+            "7083": 6
+          },
+          "picks": []
+        },
+        {
+          "id": "1428100247111872512",
+          "week": 10,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "9482": 2
+          },
+          "drops": {
+            "11579": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1427825975097327616",
+          "week": 10,
+          "type": "trade",
+          "rosters": [
+            2,
+            5
+          ],
+          "adds": {
+            "8137": 2,
+            "8150": 5
+          },
+          "drops": {
+            "8137": 5,
+            "8150": 2
+          },
+          "picks": [
+            {
+              "round": 3,
+              "league_id": null,
+              "season": "2027",
+              "roster_id": 2,
+              "owner_id": 5,
+              "previous_owner_id": 2
+            }
+          ]
+        },
+        {
+          "id": "1427379508142428160",
+          "week": 10,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "13337": 2
+          },
+          "drops": {
+            "9482": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1427025247839731712",
+          "week": 10,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "10219": 5
+          },
+          "drops": {
+            "12536": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1426636131276984320",
+          "week": 10,
+          "type": "free_agent",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "12491": 1
+          },
+          "drops": {
+            "4035": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1426584825912913920",
+          "week": 10,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "13333": 5
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1426518490289811456",
+          "week": 10,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "7600": 7
+          },
+          "drops": {
+            "13320": 7
+          },
+          "picks": []
+        },
+        {
+          "id": "1426518155395608576",
+          "week": 10,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": null,
+          "drops": {
+            "12472": 7
+          },
+          "picks": []
+        },
+        {
+          "id": "1426400450067853312",
+          "week": 10,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": null,
+          "drops": {
+            "5849": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1430925978200195072",
+          "week": 11,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": null,
+          "drops": {
+            "9482": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1430329660377415680",
+          "week": 11,
+          "type": "waiver",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "11624": 7
+          },
+          "drops": {
+            "13268": 7
+          },
+          "picks": []
+        },
+        {
+          "id": "1430021712593829888",
+          "week": 11,
+          "type": "free_agent",
+          "rosters": [
+            2
+          ],
+          "adds": null,
+          "drops": {
+            "11624": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1429972206728773632",
+          "week": 11,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "12494": 7
+          },
+          "drops": {
+            "13425": 7
+          },
+          "picks": []
+        },
+        {
+          "id": "1429217948177829888",
+          "week": 11,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "13425": 7
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1428904378265264128",
+          "week": 11,
+          "type": "free_agent",
+          "rosters": [
+            9
+          ],
+          "adds": {
+            "5001": 9
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1433502758907940864",
+          "week": 12,
+          "type": "waiver",
+          "rosters": [
+            2
+          ],
+          "adds": {
+            "12524": 2
+          },
+          "drops": {
+            "11630": 2
+          },
+          "picks": []
+        },
+        {
+          "id": "1432881634817875968",
+          "week": 12,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "9482": 5
+          },
+          "drops": {
+            "13333": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1432870863589371904",
+          "week": 12,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "13414": 3
+          },
+          "drops": {
+            "6130": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1432870539768139776",
+          "week": 12,
+          "type": "waiver",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "13394": 3
+          },
+          "drops": {
+            "11435": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1432859943639212032",
+          "week": 12,
+          "type": "free_agent",
+          "rosters": [
+            10
+          ],
+          "adds": {
+            "2505": 10
+          },
+          "drops": {
+            "8161": 10
+          },
+          "picks": []
+        },
+        {
+          "id": "1431416904236412928",
+          "week": 12,
+          "type": "free_agent",
+          "rosters": [
+            6
+          ],
+          "adds": null,
+          "drops": {
+            "96": 6
+          },
+          "picks": []
+        },
+        {
+          "id": "1431390887425884160",
+          "week": 12,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "8210": 8
+          },
+          "drops": {
+            "7567": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1431390532155760640",
+          "week": 12,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "4972": 8
+          },
+          "drops": {
+            "5870": 8
+          },
+          "picks": []
+        },
+        {
+          "id": "1431329467078311936",
+          "week": 12,
+          "type": "free_agent",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "9229": 1
+          },
+          "drops": {
+            "6806": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1436221738525409280",
+          "week": 13,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "12492": 1
+          },
+          "drops": {
+            "11610": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1436221630773735424",
+          "week": 13,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "11729": 1
+          },
+          "drops": {
+            "12491": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1435879723245776896",
+          "week": 13,
+          "type": "waiver",
+          "rosters": [
+            6
+          ],
+          "adds": {
+            "11292": 6
+          },
+          "drops": null,
+          "picks": []
+        },
+        {
+          "id": "1435346537336033280",
+          "week": 13,
+          "type": "free_agent",
+          "rosters": [
+            5
+          ],
+          "adds": {
+            "13322": 5
+          },
+          "drops": {
+            "13305": 5
+          },
+          "picks": []
+        },
+        {
+          "id": "1434423252549132288",
+          "week": 13,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": null,
+          "drops": {
+            "3257": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1433844138821832704",
+          "week": 13,
+          "type": "free_agent",
+          "rosters": [
+            3
+          ],
+          "adds": {
+            "12540": 3
+          },
+          "drops": {
+            "3321": 3
+          },
+          "picks": []
+        },
+        {
+          "id": "1438690326918221824",
+          "week": 14,
+          "type": "waiver",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "9506": 1
+          },
+          "drops": {
+            "11729": 1
+          },
+          "picks": []
+        },
+        {
+          "id": "1437318129440002048",
+          "week": 14,
+          "type": "free_agent",
+          "rosters": [
+            7
+          ],
+          "adds": {
+            "12718": 7
+          },
+          "drops": {
+            "12494": 7
+          },
+          "picks": []
+        },
+        {
+          "id": "1436853278313811968",
+          "week": 14,
+          "type": "free_agent",
+          "rosters": [
+            8
+          ],
+          "adds": {
+            "4066": 8
+          },
+          "drops": null,
+          "picks": []
+        }
+      ],
+      "drafts": [
+        {
+          "draft": "1395149451579904000",
+          "pick": 1,
+          "round": 1,
+          "roster": 10,
+          "player": "Josh Allen"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 2,
+          "round": 1,
+          "roster": 1,
+          "player": "Jahmyr Gibbs"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 3,
+          "round": 1,
+          "roster": 8,
+          "player": "Bijan Robinson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 4,
+          "round": 1,
+          "roster": 4,
+          "player": "Ja'Marr Chase"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 5,
+          "round": 1,
+          "roster": 2,
+          "player": "Amon-Ra St. Brown"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 6,
+          "round": 1,
+          "roster": 7,
+          "player": "Puka Nacua"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 7,
+          "round": 1,
+          "roster": 9,
+          "player": "Jaxon Smith-Njigba"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 8,
+          "round": 1,
+          "roster": 6,
+          "player": "Lamar Jackson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 9,
+          "round": 1,
+          "roster": 3,
+          "player": "Drake Maye"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 10,
+          "round": 1,
+          "roster": 5,
+          "player": "Brock Bowers"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 11,
+          "round": 2,
+          "roster": 5,
+          "player": "Caleb Williams"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 12,
+          "round": 2,
+          "roster": 3,
+          "player": "CeeDee Lamb"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 13,
+          "round": 2,
+          "roster": 6,
+          "player": "Jayden Daniels"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 14,
+          "round": 2,
+          "roster": 9,
+          "player": "Justin Jefferson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 15,
+          "round": 2,
+          "roster": 7,
+          "player": "Jonathan Taylor"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 16,
+          "round": 2,
+          "roster": 2,
+          "player": "James Cook"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 17,
+          "round": 2,
+          "roster": 4,
+          "player": "Joe Burrow"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 18,
+          "round": 2,
+          "roster": 8,
+          "player": "Jalen Hurts"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 19,
+          "round": 2,
+          "roster": 1,
+          "player": "Ashton Jeanty"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 20,
+          "round": 2,
+          "roster": 10,
+          "player": "Malik Nabers"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 21,
+          "round": 3,
+          "roster": 10,
+          "player": "Justin Herbert"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 22,
+          "round": 3,
+          "roster": 1,
+          "player": "Omarion Hampton"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 23,
+          "round": 3,
+          "roster": 8,
+          "player": "Trey McBride"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 24,
+          "round": 3,
+          "roster": 4,
+          "player": "De'Von Achane"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 25,
+          "round": 3,
+          "roster": 2,
+          "player": "Chase Brown"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 26,
+          "round": 3,
+          "roster": 7,
+          "player": "Dak Prescott"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 27,
+          "round": 3,
+          "roster": 9,
+          "player": "Jeremiyah Love"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 28,
+          "round": 3,
+          "roster": 6,
+          "player": "Drake London"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 29,
+          "round": 3,
+          "roster": 3,
+          "player": "Tetairoa McMillan"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 30,
+          "round": 3,
+          "roster": 5,
+          "player": "George Pickens"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 31,
+          "round": 4,
+          "roster": 5,
+          "player": "Saquon Barkley"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 32,
+          "round": 4,
+          "roster": 3,
+          "player": "Emeka Egbuka"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 33,
+          "round": 4,
+          "roster": 6,
+          "player": "Christian McCaffrey"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 34,
+          "round": 4,
+          "roster": 9,
+          "player": "Jaxson Dart"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 35,
+          "round": 4,
+          "roster": 7,
+          "player": "Colston Loveland"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 36,
+          "round": 4,
+          "roster": 2,
+          "player": "Ladd McConkey"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 37,
+          "round": 4,
+          "roster": 4,
+          "player": "Nico Collins"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 38,
+          "round": 4,
+          "roster": 8,
+          "player": "Chris Olave"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 39,
+          "round": 4,
+          "roster": 1,
+          "player": "DeVonta Smith"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 40,
+          "round": 4,
+          "roster": 10,
+          "player": "Garrett Wilson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 41,
+          "round": 5,
+          "roster": 10,
+          "player": "TreVeyon Henderson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 42,
+          "round": 5,
+          "roster": 1,
+          "player": "Bo Nix"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 43,
+          "round": 5,
+          "roster": 8,
+          "player": "Kenneth Walker"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 44,
+          "round": 5,
+          "roster": 4,
+          "player": "Quinshon Judkins"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 45,
+          "round": 5,
+          "roster": 2,
+          "player": "Trevor Lawrence"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 46,
+          "round": 5,
+          "roster": 7,
+          "player": "A.J. Brown"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 47,
+          "round": 5,
+          "roster": 9,
+          "player": "Breece Hall"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 48,
+          "round": 5,
+          "roster": 6,
+          "player": "Tyler Warren"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 49,
+          "round": 5,
+          "roster": 3,
+          "player": "Kyren Williams"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 50,
+          "round": 5,
+          "roster": 5,
+          "player": "Zay Flowers"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 51,
+          "round": 6,
+          "roster": 5,
+          "player": "Carnell Tate"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 52,
+          "round": 6,
+          "roster": 3,
+          "player": "Rome Odunze"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 53,
+          "round": 6,
+          "roster": 6,
+          "player": "Rashee Rice"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 54,
+          "round": 6,
+          "roster": 9,
+          "player": "Cam Skattebo"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 55,
+          "round": 6,
+          "roster": 7,
+          "player": "Derrick Henry"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 56,
+          "round": 6,
+          "roster": 2,
+          "player": "Jadarian Price"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 57,
+          "round": 6,
+          "roster": 4,
+          "player": "Bucky Irving"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 58,
+          "round": 6,
+          "roster": 8,
+          "player": "Jaylen Waddle"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 59,
+          "round": 6,
+          "roster": 1,
+          "player": "Luther Burden"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 60,
+          "round": 6,
+          "roster": 10,
+          "player": "Bhayshul Tuten"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 61,
+          "round": 7,
+          "roster": 10,
+          "player": "D'Andre Swift"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 62,
+          "round": 7,
+          "roster": 1,
+          "player": "Patrick Mahomes"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 63,
+          "round": 7,
+          "roster": 8,
+          "player": "Jameson Williams"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 64,
+          "round": 7,
+          "roster": 4,
+          "player": "Brock Purdy"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 65,
+          "round": 7,
+          "roster": 2,
+          "player": "Tucker Kraft"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 66,
+          "round": 7,
+          "roster": 7,
+          "player": "Javonte Williams"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 67,
+          "round": 7,
+          "roster": 9,
+          "player": "Marvin Harrison"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 68,
+          "round": 7,
+          "roster": 6,
+          "player": "Tee Higgins"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 69,
+          "round": 7,
+          "roster": 3,
+          "player": "Travis Etienne"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 70,
+          "round": 7,
+          "roster": 5,
+          "player": "DJ Moore"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 71,
+          "round": 8,
+          "roster": 5,
+          "player": "David Montgomery"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 72,
+          "round": 8,
+          "roster": 3,
+          "player": "Harold Fannin"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 73,
+          "round": 8,
+          "roster": 6,
+          "player": "Josh Jacobs"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 74,
+          "round": 8,
+          "roster": 9,
+          "player": "Jordan Love"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 75,
+          "round": 8,
+          "roster": 7,
+          "player": "Makai Lemon"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 76,
+          "round": 8,
+          "roster": 2,
+          "player": "Parker Washington"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 77,
+          "round": 8,
+          "roster": 4,
+          "player": "Brian Thomas"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 78,
+          "round": 8,
+          "roster": 8,
+          "player": "Kyle Pitts"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 79,
+          "round": 8,
+          "roster": 1,
+          "player": "Sam LaPorta"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 80,
+          "round": 8,
+          "roster": 10,
+          "player": "Kyle Monangai"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 81,
+          "round": 9,
+          "roster": 10,
+          "player": "Jordan Addison"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 82,
+          "round": 9,
+          "roster": 1,
+          "player": "KC Concepcion"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 83,
+          "round": 9,
+          "roster": 8,
+          "player": "Jared Goff"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 84,
+          "round": 9,
+          "roster": 4,
+          "player": "Dalton Kincaid"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 85,
+          "round": 9,
+          "roster": 2,
+          "player": "Tyler Shough"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 86,
+          "round": 9,
+          "roster": 7,
+          "player": "Matthew Stafford"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 87,
+          "round": 9,
+          "roster": 9,
+          "player": "Michael Wilson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 88,
+          "round": 9,
+          "roster": 6,
+          "player": "Fernando Mendoza"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 89,
+          "round": 9,
+          "roster": 3,
+          "player": "RJ Harvey"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 90,
+          "round": 9,
+          "roster": 5,
+          "player": "Kyler Murray"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 91,
+          "round": 10,
+          "roster": 5,
+          "player": "Jonathon Brooks"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 92,
+          "round": 10,
+          "roster": 3,
+          "player": "Baker Mayfield"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 93,
+          "round": 10,
+          "roster": 6,
+          "player": "Davante Adams"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 94,
+          "round": 10,
+          "roster": 9,
+          "player": "Cam Ward"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 95,
+          "round": 10,
+          "roster": 7,
+          "player": "Alec Pierce"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 96,
+          "round": 10,
+          "roster": 2,
+          "player": "Oronde Gadsden"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 97,
+          "round": 10,
+          "roster": 4,
+          "player": "Christian Watson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 98,
+          "round": 10,
+          "roster": 8,
+          "player": "Terry McLaurin"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 99,
+          "round": 10,
+          "roster": 1,
+          "player": "Jordyn Tyson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 100,
+          "round": 10,
+          "roster": 10,
+          "player": "Kenyon Sadiq"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 101,
+          "round": 11,
+          "roster": 10,
+          "player": "Blake Corum"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 102,
+          "round": 11,
+          "roster": 1,
+          "player": "Isaiah Likely"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 103,
+          "round": 11,
+          "roster": 8,
+          "player": "Jaylen Warren"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 104,
+          "round": 11,
+          "roster": 4,
+          "player": "DK Metcalf"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 105,
+          "round": 11,
+          "roster": 2,
+          "player": "Bryce Young"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 106,
+          "round": 11,
+          "roster": 7,
+          "player": "Chuba Hubbard"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 107,
+          "round": 11,
+          "roster": 9,
+          "player": "Matthew Golden"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 108,
+          "round": 11,
+          "roster": 6,
+          "player": "George Kittle"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 109,
+          "round": 11,
+          "roster": 3,
+          "player": "Quentin Johnston"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 110,
+          "round": 11,
+          "roster": 5,
+          "player": "Brenton Strange"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 111,
+          "round": 12,
+          "roster": 5,
+          "player": "Rico Dowdle"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 112,
+          "round": 12,
+          "roster": 3,
+          "player": "Rhamondre Stevenson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 113,
+          "round": 12,
+          "roster": 6,
+          "player": "Mike Evans"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 114,
+          "round": 12,
+          "roster": 9,
+          "player": "Jake Ferguson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 115,
+          "round": 12,
+          "roster": 7,
+          "player": "Sam Darnold"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 116,
+          "round": 12,
+          "roster": 2,
+          "player": "Jacory Croskey-Merritt"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 117,
+          "round": 12,
+          "roster": 4,
+          "player": "Travis Kelce"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 118,
+          "round": 12,
+          "roster": 8,
+          "player": "Denzel Boston"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 119,
+          "round": 12,
+          "roster": 1,
+          "player": "Jayden Higgins"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 120,
+          "round": 12,
+          "roster": 10,
+          "player": "Wan'Dale Robinson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 121,
+          "round": 13,
+          "roster": 10,
+          "player": "Josh Downs"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 122,
+          "round": 13,
+          "roster": 1,
+          "player": "J.K. Dobbins"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 123,
+          "round": 13,
+          "roster": 8,
+          "player": "Omar Cooper"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 124,
+          "round": 13,
+          "roster": 4,
+          "player": "Tony Pollard"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 125,
+          "round": 13,
+          "roster": 2,
+          "player": "Xavier Worthy"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 126,
+          "round": 13,
+          "roster": 7,
+          "player": "Khalil Shakir"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 127,
+          "round": 13,
+          "roster": 9,
+          "player": "AJ Barner"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 128,
+          "round": 13,
+          "roster": 6,
+          "player": "Jonah Coleman"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 129,
+          "round": 13,
+          "roster": 3,
+          "player": "Michael Pittman"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 130,
+          "round": 13,
+          "roster": 5,
+          "player": "Jayden Reed"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 131,
+          "round": 14,
+          "roster": 5,
+          "player": "De'Zhaun Stribling"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 132,
+          "round": 14,
+          "roster": 3,
+          "player": "Eli Stowers"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 133,
+          "round": 14,
+          "roster": 6,
+          "player": "Courtland Sutton"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 134,
+          "round": 14,
+          "roster": 9,
+          "player": "Jordan Mason"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 135,
+          "round": 14,
+          "roster": 7,
+          "player": "Travis Hunter"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 136,
+          "round": 14,
+          "roster": 2,
+          "player": "Nicholas Singleton"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 137,
+          "round": 14,
+          "roster": 4,
+          "player": "Jalen Coker"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 138,
+          "round": 14,
+          "roster": 8,
+          "player": "Kenny Gainwell"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 139,
+          "round": 14,
+          "roster": 1,
+          "player": "C.J. Stroud"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 140,
+          "round": 14,
+          "roster": 10,
+          "player": "Jakobi Meyers"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 141,
+          "round": 15,
+          "roster": 10,
+          "player": "Woody Marks"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 142,
+          "round": 15,
+          "roster": 1,
+          "player": "Chris Bell"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 143,
+          "round": 15,
+          "roster": 8,
+          "player": "Tyrone Tracy"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 144,
+          "round": 15,
+          "roster": 4,
+          "player": "Germie Bernard"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 145,
+          "round": 15,
+          "roster": 2,
+          "player": "Antonio Williams"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 146,
+          "round": 15,
+          "roster": 7,
+          "player": "Rachaad White"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 147,
+          "round": 15,
+          "roster": 9,
+          "player": "Chris Godwin"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 148,
+          "round": 15,
+          "roster": 6,
+          "player": "Tyler Allgeier"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 149,
+          "round": 15,
+          "roster": 3,
+          "player": "Emmett Johnson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 150,
+          "round": 15,
+          "roster": 5,
+          "player": "Ty Simpson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 151,
+          "round": 16,
+          "roster": 5,
+          "player": "Mike Washington"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 152,
+          "round": 16,
+          "roster": 3,
+          "player": "Dylan Sampson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 153,
+          "round": 16,
+          "roster": 6,
+          "player": "Tyjae Spears"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 154,
+          "round": 16,
+          "roster": 9,
+          "player": "Romeo Doubs"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 155,
+          "round": 16,
+          "roster": 7,
+          "player": "Stefon Diggs"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 156,
+          "round": 16,
+          "roster": 2,
+          "player": "Skyler Bell"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 157,
+          "round": 16,
+          "roster": 4,
+          "player": "Carson Beck"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 158,
+          "round": 16,
+          "roster": 8,
+          "player": "Chris Rodriguez"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 159,
+          "round": 16,
+          "roster": 1,
+          "player": "Zach Charbonnet"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 160,
+          "round": 16,
+          "roster": 10,
+          "player": "Mark Andrews"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 161,
+          "round": 17,
+          "roster": 10,
+          "player": "Malik Willis"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 162,
+          "round": 17,
+          "roster": 1,
+          "player": "Rashid Shaheed"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 163,
+          "round": 17,
+          "roster": 8,
+          "player": "Daniel Jones"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 164,
+          "round": 17,
+          "roster": 4,
+          "player": "Braelon Allen"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 165,
+          "round": 17,
+          "roster": 2,
+          "player": "Eli Raridon"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 166,
+          "round": 17,
+          "roster": 7,
+          "player": "Zachariah Branch"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 167,
+          "round": 17,
+          "roster": 9,
+          "player": "Tank Bigsby"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 168,
+          "round": 17,
+          "roster": 6,
+          "player": "Aaron Jones"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 169,
+          "round": 17,
+          "roster": 3,
+          "player": "Dallas Goedert"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 170,
+          "round": 17,
+          "roster": 5,
+          "player": "Chig Okonkwo"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 171,
+          "round": 18,
+          "roster": 5,
+          "player": "Jalen Nailor"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 172,
+          "round": 18,
+          "roster": 3,
+          "player": "Shedeur Sanders"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 173,
+          "round": 18,
+          "roster": 6,
+          "player": "Jalen McMillan"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 174,
+          "round": 18,
+          "roster": 9,
+          "player": "Keaton Mitchell"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 175,
+          "round": 18,
+          "roster": 7,
+          "player": "Elijah Sarratt"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 176,
+          "round": 18,
+          "roster": 2,
+          "player": "Ja'Kobi Lane"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 177,
+          "round": 18,
+          "roster": 4,
+          "player": "Isiah Pacheco"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 178,
+          "round": 18,
+          "roster": 8,
+          "player": "Juwan Johnson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 179,
+          "round": 18,
+          "roster": 1,
+          "player": "Tre' Harris"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 180,
+          "round": 18,
+          "roster": 10,
+          "player": "Terrance Ferguson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 181,
+          "round": 19,
+          "roster": 10,
+          "player": "T.J. Hockenson"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 182,
+          "round": 19,
+          "roster": 1,
+          "player": "Cyrus Allen"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 183,
+          "round": 19,
+          "roster": 8,
+          "player": "Deebo Samuel"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 184,
+          "round": 19,
+          "roster": 4,
+          "player": "Hunter Henry"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 185,
+          "round": 19,
+          "roster": 2,
+          "player": "Alvin Kamara"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 186,
+          "round": 19,
+          "roster": 7,
+          "player": "Malachi Fields"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 187,
+          "round": 19,
+          "roster": 9,
+          "player": "Jacoby Brissett"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 188,
+          "round": 19,
+          "roster": 6,
+          "player": "Gunnar Helm"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 189,
+          "round": 19,
+          "roster": 3,
+          "player": "Isaac TeSlaa"
+        },
+        {
+          "draft": "1395149451579904000",
+          "pick": 190,
+          "round": 19,
+          "roster": 5,
+          "player": "Kaytron Allen"
+        }
+      ],
+      "bracket": [
+        {
+          "m": 1,
+          "r": 1,
+          "l": null,
+          "w": null,
+          "t1": 6,
+          "t2": 9
+        },
+        {
+          "m": 2,
+          "r": 1,
+          "l": null,
+          "w": null,
+          "t1": 8,
+          "t2": 7
+        },
+        {
+          "m": 3,
+          "r": 2,
+          "l": null,
+          "w": null,
+          "t1": 1,
+          "t2": null,
+          "t2_from": {
+            "w": 1
+          }
+        },
+        {
+          "m": 4,
+          "r": 2,
+          "l": null,
+          "w": null,
+          "t1": 4,
+          "t2": null,
+          "t2_from": {
+            "w": 2
+          }
+        },
+        {
+          "p": 5,
+          "m": 5,
+          "r": 2,
+          "l": null,
+          "w": null,
+          "t1": null,
+          "t2": null,
+          "t2_from": {
+            "l": 2
+          },
+          "t1_from": {
+            "l": 1
+          }
+        },
+        {
+          "p": 1,
+          "m": 6,
+          "r": 3,
+          "l": null,
+          "w": null,
+          "t1": null,
+          "t2": null,
+          "t2_from": {
+            "w": 4
+          },
+          "t1_from": {
+            "w": 3
+          }
+        },
+        {
+          "p": 3,
+          "m": 7,
+          "r": 3,
+          "l": null,
+          "w": null,
+          "t1": null,
+          "t2": null,
+          "t2_from": {
+            "l": 4
+          },
+          "t1_from": {
+            "l": 3
+          }
+        }
+      ],
+      "champion": null
+    }
+  },
+  "updated": "2026-12-17T00:38:45.069696+00:00",
+  "source": "Sleeper API"
+}
