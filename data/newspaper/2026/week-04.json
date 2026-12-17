@@ -1,0 +1,2663 @@
+{
+  "schema": 1,
+  "season": "2026",
+  "week": 4,
+  "source": "Sleeper API",
+  "edition_status": "Reconstructed historical edition",
+  "source_updated": "2026-12-17T22:22:27.581422+00:00",
+  "identity_scope": "Verified mapped identities across seasons only; otherwise season-specific",
+  "next_week": 5,
+  "rankings": [
+    {
+      "id": 8,
+      "name": "Quan",
+      "wins": 3,
+      "losses": 1,
+      "ties": 0,
+      "pf": 678.18,
+      "pa": 512.16,
+      "ppg": 169.55,
+      "rank": 1,
+      "standings_rank": 2,
+      "power_score": 93.33,
+      "rank_change": 0,
+      "playoff_odds": 100.0,
+      "odds_change": 0.0,
+      "sos": 136.65
+    },
+    {
+      "id": 1,
+      "name": "Zach",
+      "wins": 3,
+      "losses": 1,
+      "ties": 0,
+      "pf": 645.84,
+      "pa": 588.84,
+      "ppg": 161.46,
+      "rank": 2,
+      "standings_rank": 3,
+      "power_score": 86.67,
+      "rank_change": 0,
+      "playoff_odds": 100.0,
+      "odds_change": 0.15,
+      "sos": 138.35
+    },
+    {
+      "id": 7,
+      "name": "Sam",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "pf": 583.78,
+      "pa": 616.6,
+      "ppg": 145.94,
+      "rank": 3,
+      "standings_rank": 4,
+      "power_score": 68.89,
+      "rank_change": 4,
+      "playoff_odds": 96.6,
+      "odds_change": 22.35,
+      "sos": 140.63
+    },
+    {
+      "id": 9,
+      "name": "Chase",
+      "wins": 4,
+      "losses": 0,
+      "ties": 0,
+      "pf": 526.7,
+      "pa": 467.56,
+      "ppg": 131.68,
+      "rank": 4,
+      "standings_rank": 1,
+      "power_score": 66.67,
+      "rank_change": -1,
+      "playoff_odds": 93.2,
+      "odds_change": -1.95,
+      "sos": 133.38
+    },
+    {
+      "id": 6,
+      "name": "Jake",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "pf": 563.22,
+      "pa": 538.12,
+      "ppg": 140.81,
+      "rank": 5,
+      "standings_rank": 5,
+      "power_score": 62.22,
+      "rank_change": -1,
+      "playoff_odds": 82.8,
+      "odds_change": 13.2,
+      "sos": 127.92
+    },
+    {
+      "id": 2,
+      "name": "Eli",
+      "wins": 2,
+      "losses": 2,
+      "ties": 0,
+      "pf": 510.8,
+      "pa": 507.58,
+      "ppg": 127.7,
+      "rank": 6,
+      "standings_rank": 6,
+      "power_score": 42.22,
+      "rank_change": 0,
+      "playoff_odds": 46.85,
+      "odds_change": -28.75,
+      "sos": 142.16
+    },
+    {
+      "id": 4,
+      "name": "Bailey",
+      "wins": 1,
+      "losses": 3,
+      "ties": 0,
+      "pf": 537.52,
+      "pa": 553.12,
+      "ppg": 134.38,
+      "rank": 7,
+      "standings_rank": 7,
+      "power_score": 40.0,
+      "rank_change": -2,
+      "playoff_odds": 48.8,
+      "odds_change": -11.6,
+      "sos": 134.16
+    },
+    {
+      "id": 3,
+      "name": "Stephen",
+      "wins": 1,
+      "losses": 3,
+      "ties": 0,
+      "pf": 506.3,
+      "pa": 459.04,
+      "ppg": 126.58,
+      "rank": 8,
+      "standings_rank": 8,
+      "power_score": 20.0,
+      "rank_change": 2,
+      "playoff_odds": 14.9,
+      "odds_change": 14.9,
+      "sos": 127.92
+    },
+    {
+      "id": 10,
+      "name": "Luke",
+      "wins": 1,
+      "losses": 3,
+      "ties": 0,
+      "pf": 471.1,
+      "pa": 542.64,
+      "ppg": 117.78,
+      "rank": 9,
+      "standings_rank": 9,
+      "power_score": 13.33,
+      "rank_change": -1,
+      "playoff_odds": 4.0,
+      "odds_change": -5.35,
+      "sos": 143.37
+    },
+    {
+      "id": 5,
+      "name": "Nick",
+      "wins": 1,
+      "losses": 3,
+      "ties": 0,
+      "pf": 445.94,
+      "pa": 683.72,
+      "ppg": 111.48,
+      "rank": 10,
+      "standings_rank": 10,
+      "power_score": 6.67,
+      "rank_change": -1,
+      "playoff_odds": 12.85,
+      "odds_change": -2.95,
+      "sos": 142.83
+    }
+  ],
+  "odds_method": "Estimated berth probability: 2,000 empirical score-resampling simulations; standard wins/PF tiebreak; not Sleeper odds",
+  "results": [
+    {
+      "week": 4,
+      "a": 1,
+      "b": 8,
+      "sa": 180.78,
+      "sb": 170.4,
+      "phase": "regular",
+      "a_name": "Zach",
+      "b_name": "Quan",
+      "margin": 10.38,
+      "winner": "Zach",
+      "stakes": "Regular season"
+    },
+    {
+      "week": 4,
+      "a": 2,
+      "b": 9,
+      "sa": 103.22,
+      "sb": 107.44,
+      "phase": "regular",
+      "a_name": "Eli",
+      "b_name": "Chase",
+      "margin": 4.22,
+      "winner": "Chase",
+      "stakes": "Regular season"
+    },
+    {
+      "week": 4,
+      "a": 3,
+      "b": 5,
+      "sa": 193.4,
+      "sb": 121.48,
+      "phase": "regular",
+      "a_name": "Stephen",
+      "b_name": "Nick",
+      "margin": 71.92,
+      "winner": "Stephen",
+      "stakes": "Regular season"
+    },
+    {
+      "week": 4,
+      "a": 4,
+      "b": 10,
+      "sa": 109.54,
+      "sb": 87.28,
+      "phase": "regular",
+      "a_name": "Bailey",
+      "b_name": "Luke",
+      "margin": 22.26,
+      "winner": "Bailey",
+      "stakes": "Regular season"
+    },
+    {
+      "week": 4,
+      "a": 6,
+      "b": 7,
+      "sa": 145.84,
+      "sb": 173.48,
+      "phase": "regular",
+      "a_name": "Jake",
+      "b_name": "Sam",
+      "margin": 27.64,
+      "winner": "Sam",
+      "stakes": "Regular season"
+    }
+  ],
+  "featured": {
+    "a": 1,
+    "b": 6,
+    "phase": "regular",
+    "stakes": "Regular season",
+    "rivalry": {
+      "a": 1,
+      "b": 6,
+      "names": [
+        "Zach",
+        "Jake"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    "priority": 8,
+    "reasons": [
+      "Nearby in the regular-season standings."
+    ]
+  },
+  "upcoming": [
+    {
+      "a": 1,
+      "b": 6,
+      "phase": "regular",
+      "stakes": "Regular season",
+      "rivalry": {
+        "a": 1,
+        "b": 6,
+        "names": [
+          "Zach",
+          "Jake"
+        ],
+        "record": [
+          0,
+          0,
+          0
+        ],
+        "meetings": 0,
+        "intensity": 0,
+        "classification": "Ordinary matchup",
+        "dominance": "No active winning streak",
+        "close_games": 0,
+        "championship_bracket_meetings": 0,
+        "streak": 0,
+        "streak_manager": null,
+        "closest": null,
+        "largest": null,
+        "last": null,
+        "history": []
+      },
+      "priority": 8,
+      "reasons": [
+        "Nearby in the regular-season standings."
+      ]
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "phase": "regular",
+      "stakes": "Regular season",
+      "rivalry": {
+        "a": 2,
+        "b": 5,
+        "names": [
+          "Eli",
+          "Nick"
+        ],
+        "record": [
+          0,
+          0,
+          0
+        ],
+        "meetings": 0,
+        "intensity": 0,
+        "classification": "Ordinary matchup",
+        "dominance": "No active winning streak",
+        "close_games": 0,
+        "championship_bracket_meetings": 0,
+        "streak": 0,
+        "streak_manager": null,
+        "closest": null,
+        "largest": null,
+        "last": null,
+        "history": []
+      },
+      "priority": 0,
+      "reasons": []
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "phase": "regular",
+      "stakes": "Regular season",
+      "rivalry": {
+        "a": 3,
+        "b": 7,
+        "names": [
+          "Stephen",
+          "Sam"
+        ],
+        "record": [
+          0,
+          0,
+          0
+        ],
+        "meetings": 0,
+        "intensity": 0,
+        "classification": "Ordinary matchup",
+        "dominance": "No active winning streak",
+        "close_games": 0,
+        "championship_bracket_meetings": 0,
+        "streak": 0,
+        "streak_manager": null,
+        "closest": null,
+        "largest": null,
+        "last": null,
+        "history": []
+      },
+      "priority": 0,
+      "reasons": []
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "phase": "regular",
+      "stakes": "Regular season",
+      "rivalry": {
+        "a": 4,
+        "b": 9,
+        "names": [
+          "Bailey",
+          "Chase"
+        ],
+        "record": [
+          0,
+          0,
+          0
+        ],
+        "meetings": 0,
+        "intensity": 0,
+        "classification": "Ordinary matchup",
+        "dominance": "No active winning streak",
+        "close_games": 0,
+        "championship_bracket_meetings": 0,
+        "streak": 0,
+        "streak_manager": null,
+        "closest": null,
+        "largest": null,
+        "last": null,
+        "history": []
+      },
+      "priority": 0,
+      "reasons": []
+    },
+    {
+      "a": 8,
+      "b": 10,
+      "phase": "regular",
+      "stakes": "Regular season",
+      "rivalry": {
+        "a": 8,
+        "b": 10,
+        "names": [
+          "Quan",
+          "Luke"
+        ],
+        "record": [
+          0,
+          0,
+          0
+        ],
+        "meetings": 0,
+        "intensity": 0,
+        "classification": "Ordinary matchup",
+        "dominance": "No active winning streak",
+        "close_games": 0,
+        "championship_bracket_meetings": 0,
+        "streak": 0,
+        "streak_manager": null,
+        "closest": null,
+        "largest": null,
+        "last": null,
+        "history": []
+      },
+      "priority": 0,
+      "reasons": []
+    }
+  ],
+  "highlights": [
+    "Highest matchup score: Stephen (193.40).",
+    "Closest game: Eli 103.22 – 107.44 Chase (4.22 margin).",
+    "Largest margin: Stephen 193.40 – 121.48 Nick (71.92).",
+    "New regular-season scoring record: 193.40."
+  ],
+  "top_starters": [
+    {
+      "id": "12526",
+      "name": "Tetairoa McMillan",
+      "points": 45.2,
+      "starter": true,
+      "manager": "Stephen",
+      "roster": 3
+    },
+    {
+      "id": "6786",
+      "name": "CeeDee Lamb",
+      "points": 41.3,
+      "starter": true,
+      "manager": "Zach",
+      "roster": 1
+    },
+    {
+      "id": "8150",
+      "name": "Kyren Williams",
+      "points": 36.7,
+      "starter": true,
+      "manager": "Stephen",
+      "roster": 3
+    },
+    {
+      "id": "7588",
+      "name": "Javonte Williams",
+      "points": 31.3,
+      "starter": true,
+      "manager": "Sam",
+      "roster": 7
+    },
+    {
+      "id": "8151",
+      "name": "Kenneth Walker III",
+      "points": 30.9,
+      "starter": true,
+      "manager": "Quan",
+      "roster": 8
+    },
+    {
+      "id": "7569",
+      "name": "Nico Collins",
+      "points": 30.8,
+      "starter": true,
+      "manager": "Bailey",
+      "roster": 4
+    },
+    {
+      "id": "9493",
+      "name": "Puka Nacua",
+      "points": 27.7,
+      "starter": true,
+      "manager": "Sam",
+      "roster": 7
+    },
+    {
+      "id": "9509",
+      "name": "Bijan Robinson",
+      "points": 27.7,
+      "starter": true,
+      "manager": "Quan",
+      "roster": 8
+    },
+    {
+      "id": "11564",
+      "name": "Drake Maye",
+      "points": 27.16,
+      "starter": true,
+      "manager": "Stephen",
+      "roster": 3
+    },
+    {
+      "id": "11435",
+      "name": "Emanuel Wilson",
+      "points": 27.0,
+      "starter": true,
+      "manager": "Stephen",
+      "roster": 3
+    }
+  ],
+  "top_bench": [
+    {
+      "id": "12534",
+      "name": "Kyle Monangai",
+      "points": 28.0,
+      "starter": false,
+      "manager": "Luke",
+      "roster": 10
+    },
+    {
+      "id": "5844",
+      "name": "T.J. Hockenson",
+      "points": 24.9,
+      "starter": false,
+      "manager": "Luke",
+      "roster": 10
+    },
+    {
+      "id": "8121",
+      "name": "Romeo Doubs",
+      "points": 23.8,
+      "starter": false,
+      "manager": "Chase",
+      "roster": 9
+    },
+    {
+      "id": "12512",
+      "name": "Quinshon Judkins",
+      "points": 21.6,
+      "starter": false,
+      "manager": "Bailey",
+      "roster": 4
+    },
+    {
+      "id": "9228",
+      "name": "Bryce Young",
+      "points": 21.46,
+      "starter": false,
+      "manager": "Eli",
+      "roster": 2
+    },
+    {
+      "id": "12495",
+      "name": "Ollie Gordon II",
+      "points": 18.0,
+      "starter": false,
+      "manager": "Nick",
+      "roster": 5
+    },
+    {
+      "id": "4217",
+      "name": "George Kittle",
+      "points": 17.0,
+      "starter": false,
+      "manager": "Jake",
+      "roster": 6
+    },
+    {
+      "id": "12522",
+      "name": "Cam Ward",
+      "points": 16.58,
+      "starter": false,
+      "manager": "Chase",
+      "roster": 9
+    },
+    {
+      "id": "5846",
+      "name": "DK Metcalf",
+      "points": 16.5,
+      "starter": false,
+      "manager": "Bailey",
+      "roster": 4
+    },
+    {
+      "id": "9480",
+      "name": "Brenton Strange",
+      "points": 16.5,
+      "starter": false,
+      "manager": "Nick",
+      "roster": 5
+    }
+  ],
+  "player_data_available": true,
+  "transactions": [
+    {
+      "id": "1413320614214750208",
+      "week": 4,
+      "type": "waiver",
+      "rosters": [
+        1
+      ],
+      "adds": {
+        "Keon Coleman": "Zach"
+      },
+      "drops": {
+        "Rashod Bateman": "Zach"
+      },
+      "picks": [],
+      "participants": [
+        "Zach"
+      ]
+    },
+    {
+      "id": "1413035465937874944",
+      "week": 4,
+      "type": "waiver",
+      "rosters": [
+        8
+      ],
+      "adds": {
+        "Brian Robinson Jr.": "Quan"
+      },
+      "drops": {
+        "Malik Davis": "Quan"
+      },
+      "picks": [],
+      "participants": [
+        "Quan"
+      ]
+    },
+    {
+      "id": "1412304280341233664",
+      "week": 4,
+      "type": "free_agent",
+      "rosters": [
+        3
+      ],
+      "adds": {
+        "Emanuel Wilson": "Stephen"
+      },
+      "drops": {
+        "Jaylen Wright": "Stephen"
+      },
+      "picks": [],
+      "participants": [
+        "Stephen"
+      ]
+    },
+    {
+      "id": "1412228880017739776",
+      "week": 4,
+      "type": "waiver",
+      "rosters": [
+        2
+      ],
+      "adds": {
+        "Roman Wilson": "Eli"
+      },
+      "drops": {},
+      "picks": [],
+      "participants": [
+        "Eli"
+      ]
+    },
+    {
+      "id": "1411763346415329280",
+      "week": 4,
+      "type": "free_agent",
+      "rosters": [
+        3
+      ],
+      "adds": {
+        "Jalon Daniels": "Stephen"
+      },
+      "drops": {},
+      "picks": [],
+      "participants": [
+        "Stephen"
+      ]
+    },
+    {
+      "id": "1411523657917820928",
+      "week": 4,
+      "type": "waiver",
+      "rosters": [
+        9
+      ],
+      "adds": {
+        "MarShawn Lloyd": "Chase"
+      },
+      "drops": {},
+      "picks": [],
+      "participants": [
+        "Chase"
+      ]
+    },
+    {
+      "id": "1411058950308130816",
+      "week": 4,
+      "type": "free_agent",
+      "rosters": [
+        3
+      ],
+      "adds": {
+        "Jacoby Brissett": "Stephen"
+      },
+      "drops": {
+        "Quentin Johnston": "Stephen"
+      },
+      "picks": [],
+      "participants": [
+        "Stephen"
+      ]
+    },
+    {
+      "id": "1411001303143829504",
+      "week": 4,
+      "type": "free_agent",
+      "rosters": [
+        3
+      ],
+      "adds": {
+        "Jaylen Wright": "Stephen"
+      },
+      "drops": {
+        "MarShawn Lloyd": "Stephen"
+      },
+      "picks": [],
+      "participants": [
+        "Stephen"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "title": "The Heartbreakers",
+      "text": "2026 Week 2: Bailey 154.36 – 155.04 Sam. Margin 0.68."
+    },
+    {
+      "title": "The biggest statement",
+      "text": "2026 Week 2: Nick 45.64 – 160.34 Quan. Margin 114.70."
+    }
+  ],
+  "commissioner_notes": [],
+  "rivalries": [
+    {
+      "a": 2,
+      "b": 6,
+      "names": [
+        "Eli",
+        "Jake"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 31,
+      "classification": "Ordinary matchup",
+      "dominance": "Eli leads the current streak (1)",
+      "close_games": 1,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 2,
+      "closest": {
+        "week": 2,
+        "a": 2,
+        "b": 6,
+        "sa": 129.24,
+        "sb": 122.14,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 2,
+        "a": 2,
+        "b": 6,
+        "sa": 129.24,
+        "sb": 122.14,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 2,
+        "a": 2,
+        "b": 6,
+        "sa": 129.24,
+        "sb": 122.14,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 2,
+          "a": 2,
+          "b": 6,
+          "sa": 129.24,
+          "sb": 122.14,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "names": [
+        "Eli",
+        "Chase"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 31,
+      "classification": "Ordinary matchup",
+      "dominance": "Chase leads the current streak (1)",
+      "close_games": 1,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 9,
+      "closest": {
+        "week": 4,
+        "a": 2,
+        "b": 9,
+        "sa": 103.22,
+        "sb": 107.44,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 4,
+        "a": 2,
+        "b": 9,
+        "sa": 103.22,
+        "sb": 107.44,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 4,
+        "a": 2,
+        "b": 9,
+        "sa": 103.22,
+        "sb": 107.44,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 4,
+          "a": 2,
+          "b": 9,
+          "sa": 103.22,
+          "sb": 107.44,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "names": [
+        "Stephen",
+        "Jake"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 31,
+      "classification": "Ordinary matchup",
+      "dominance": "Jake leads the current streak (1)",
+      "close_games": 1,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 6,
+      "closest": {
+        "week": 1,
+        "a": 3,
+        "b": 6,
+        "sa": 103.26,
+        "sb": 106.62,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 1,
+        "a": 3,
+        "b": 6,
+        "sa": 103.26,
+        "sb": 106.62,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 1,
+        "a": 3,
+        "b": 6,
+        "sa": 103.26,
+        "sb": 106.62,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 1,
+          "a": 3,
+          "b": 6,
+          "sa": 103.26,
+          "sb": 106.62,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "names": [
+        "Stephen",
+        "Chase"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 31,
+      "classification": "Ordinary matchup",
+      "dominance": "Chase leads the current streak (1)",
+      "close_games": 1,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 9,
+      "closest": {
+        "week": 2,
+        "a": 3,
+        "b": 9,
+        "sa": 110.9,
+        "sb": 117.1,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 2,
+        "a": 3,
+        "b": 9,
+        "sa": 110.9,
+        "sb": 117.1,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 2,
+        "a": 3,
+        "b": 9,
+        "sa": 110.9,
+        "sb": 117.1,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 2,
+          "a": 3,
+          "b": 9,
+          "sa": 110.9,
+          "sb": 117.1,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "names": [
+        "Bailey",
+        "Nick"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 31,
+      "classification": "Ordinary matchup",
+      "dominance": "Nick leads the current streak (1)",
+      "close_games": 1,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 5,
+      "closest": {
+        "week": 1,
+        "a": 4,
+        "b": 5,
+        "sa": 141.36,
+        "sb": 146.68,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 1,
+        "a": 4,
+        "b": 5,
+        "sa": 141.36,
+        "sb": 146.68,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 1,
+        "a": 4,
+        "b": 5,
+        "sa": 141.36,
+        "sb": 146.68,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 1,
+          "a": 4,
+          "b": 5,
+          "sa": 141.36,
+          "sb": 146.68,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "names": [
+        "Bailey",
+        "Sam"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 31,
+      "classification": "Ordinary matchup",
+      "dominance": "Sam leads the current streak (1)",
+      "close_games": 1,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 7,
+      "closest": {
+        "week": 2,
+        "a": 4,
+        "b": 7,
+        "sa": 154.36,
+        "sb": 155.04,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 2,
+        "a": 4,
+        "b": 7,
+        "sa": 154.36,
+        "sb": 155.04,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 2,
+        "a": 4,
+        "b": 7,
+        "sa": 154.36,
+        "sb": 155.04,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 2,
+          "a": 4,
+          "b": 7,
+          "sa": 154.36,
+          "sb": 155.04,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "names": [
+        "Zach",
+        "Bailey"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Zach leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 1,
+      "closest": {
+        "week": 3,
+        "a": 1,
+        "b": 4,
+        "sa": 164.12,
+        "sb": 132.26,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 3,
+        "a": 1,
+        "b": 4,
+        "sa": 164.12,
+        "sb": 132.26,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 3,
+        "a": 1,
+        "b": 4,
+        "sa": 164.12,
+        "sb": 132.26,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 3,
+          "a": 1,
+          "b": 4,
+          "sa": 164.12,
+          "sb": 132.26,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "names": [
+        "Zach",
+        "Quan"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Zach leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 1,
+      "closest": {
+        "week": 4,
+        "a": 1,
+        "b": 8,
+        "sa": 180.78,
+        "sb": 170.4,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 4,
+        "a": 1,
+        "b": 8,
+        "sa": 180.78,
+        "sb": 170.4,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 4,
+        "a": 1,
+        "b": 8,
+        "sa": 180.78,
+        "sb": 170.4,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 4,
+          "a": 1,
+          "b": 8,
+          "sa": 180.78,
+          "sb": 170.4,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "names": [
+        "Zach",
+        "Chase"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Chase leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 9,
+      "closest": {
+        "week": 1,
+        "a": 1,
+        "b": 9,
+        "sa": 145.74,
+        "sb": 158.28,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 1,
+        "a": 1,
+        "b": 9,
+        "sa": 145.74,
+        "sb": 158.28,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 1,
+        "a": 1,
+        "b": 9,
+        "sa": 145.74,
+        "sb": 158.28,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 1,
+          "a": 1,
+          "b": 9,
+          "sa": 145.74,
+          "sb": 158.28,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 10,
+      "names": [
+        "Zach",
+        "Luke"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Zach leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 1,
+      "closest": {
+        "week": 2,
+        "a": 1,
+        "b": 10,
+        "sa": 155.2,
+        "sb": 127.9,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 2,
+        "a": 1,
+        "b": 10,
+        "sa": 155.2,
+        "sb": 127.9,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 2,
+        "a": 1,
+        "b": 10,
+        "sa": 155.2,
+        "sb": 127.9,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 2,
+          "a": 1,
+          "b": 10,
+          "sa": 155.2,
+          "sb": 127.9,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "names": [
+        "Eli",
+        "Stephen"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Eli leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 2,
+      "closest": {
+        "week": 3,
+        "a": 2,
+        "b": 3,
+        "sa": 113.84,
+        "sb": 98.74,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 3,
+        "a": 2,
+        "b": 3,
+        "sa": 113.84,
+        "sb": 98.74,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 3,
+        "a": 2,
+        "b": 3,
+        "sa": 113.84,
+        "sb": 98.74,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 3,
+          "a": 2,
+          "b": 3,
+          "sa": 113.84,
+          "sb": 98.74,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "names": [
+        "Eli",
+        "Quan"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Quan leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 8,
+      "closest": {
+        "week": 1,
+        "a": 2,
+        "b": 8,
+        "sa": 164.5,
+        "sb": 179.26,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 1,
+        "a": 2,
+        "b": 8,
+        "sa": 164.5,
+        "sb": 179.26,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 1,
+        "a": 2,
+        "b": 8,
+        "sa": 164.5,
+        "sb": 179.26,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 1,
+          "a": 2,
+          "b": 8,
+          "sa": 164.5,
+          "sb": 179.26,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "names": [
+        "Stephen",
+        "Nick"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Stephen leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 3,
+      "closest": {
+        "week": 4,
+        "a": 3,
+        "b": 5,
+        "sa": 193.4,
+        "sb": 121.48,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 4,
+        "a": 3,
+        "b": 5,
+        "sa": 193.4,
+        "sb": 121.48,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 4,
+        "a": 3,
+        "b": 5,
+        "sa": 193.4,
+        "sb": 121.48,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 4,
+          "a": 3,
+          "b": 5,
+          "sa": 193.4,
+          "sb": 121.48,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 10,
+      "names": [
+        "Bailey",
+        "Luke"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Bailey leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 4,
+      "closest": {
+        "week": 4,
+        "a": 4,
+        "b": 10,
+        "sa": 109.54,
+        "sb": 87.28,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 4,
+        "a": 4,
+        "b": 10,
+        "sa": 109.54,
+        "sb": 87.28,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 4,
+        "a": 4,
+        "b": 10,
+        "sa": 109.54,
+        "sb": 87.28,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 4,
+          "a": 4,
+          "b": 10,
+          "sa": 109.54,
+          "sb": 87.28,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "names": [
+        "Nick",
+        "Jake"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Jake leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 6,
+      "closest": {
+        "week": 3,
+        "a": 5,
+        "b": 6,
+        "sa": 132.14,
+        "sb": 188.62,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 3,
+        "a": 5,
+        "b": 6,
+        "sa": 132.14,
+        "sb": 188.62,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 3,
+        "a": 5,
+        "b": 6,
+        "sa": 132.14,
+        "sb": 188.62,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 3,
+          "a": 5,
+          "b": 6,
+          "sa": 132.14,
+          "sb": 188.62,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "names": [
+        "Nick",
+        "Quan"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Quan leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 8,
+      "closest": {
+        "week": 2,
+        "a": 5,
+        "b": 8,
+        "sa": 45.64,
+        "sb": 160.34,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 2,
+        "a": 5,
+        "b": 8,
+        "sa": 45.64,
+        "sb": 160.34,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 2,
+        "a": 5,
+        "b": 8,
+        "sa": 45.64,
+        "sb": 160.34,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 2,
+          "a": 5,
+          "b": 8,
+          "sa": 45.64,
+          "sb": 160.34,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "names": [
+        "Jake",
+        "Sam"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Sam leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 7,
+      "closest": {
+        "week": 4,
+        "a": 6,
+        "b": 7,
+        "sa": 145.84,
+        "sb": 173.48,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 4,
+        "a": 6,
+        "b": 7,
+        "sa": 145.84,
+        "sb": 173.48,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 4,
+        "a": 6,
+        "b": 7,
+        "sa": 145.84,
+        "sb": 173.48,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 4,
+          "a": 6,
+          "b": 7,
+          "sa": 145.84,
+          "sb": 173.48,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "names": [
+        "Sam",
+        "Quan"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Quan leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 8,
+      "closest": {
+        "week": 3,
+        "a": 7,
+        "b": 8,
+        "sa": 121.24,
+        "sb": 168.18,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 3,
+        "a": 7,
+        "b": 8,
+        "sa": 121.24,
+        "sb": 168.18,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 3,
+        "a": 7,
+        "b": 8,
+        "sa": 121.24,
+        "sb": 168.18,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 3,
+          "a": 7,
+          "b": 8,
+          "sa": 121.24,
+          "sb": 168.18,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 7,
+      "b": 10,
+      "names": [
+        "Sam",
+        "Luke"
+      ],
+      "record": [
+        0,
+        1,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Luke leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 10,
+      "closest": {
+        "week": 1,
+        "a": 7,
+        "b": 10,
+        "sa": 134.02,
+        "sb": 148.22,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 1,
+        "a": 7,
+        "b": 10,
+        "sa": 134.02,
+        "sb": 148.22,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 1,
+        "a": 7,
+        "b": 10,
+        "sa": 134.02,
+        "sb": 148.22,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 1,
+          "a": 7,
+          "b": 10,
+          "sa": 134.02,
+          "sb": 148.22,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 9,
+      "b": 10,
+      "names": [
+        "Chase",
+        "Luke"
+      ],
+      "record": [
+        1,
+        0,
+        0
+      ],
+      "meetings": 1,
+      "intensity": 6,
+      "classification": "Ordinary matchup",
+      "dominance": "Chase leads the current streak (1)",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 1,
+      "streak_manager": 9,
+      "closest": {
+        "week": 3,
+        "a": 9,
+        "b": 10,
+        "sa": 143.88,
+        "sb": 107.7,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "largest": {
+        "week": 3,
+        "a": 9,
+        "b": 10,
+        "sa": 143.88,
+        "sb": 107.7,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "last": {
+        "week": 3,
+        "a": 9,
+        "b": 10,
+        "sa": 143.88,
+        "sb": 107.7,
+        "phase": "regular",
+        "season": "2026",
+        "stakes": "Regular season"
+      },
+      "history": [
+        {
+          "week": 3,
+          "a": 9,
+          "b": 10,
+          "sa": 143.88,
+          "sb": 107.7,
+          "phase": "regular",
+          "season": "2026",
+          "stakes": "Regular season"
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "names": [
+        "Zach",
+        "Eli"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "names": [
+        "Zach",
+        "Stephen"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "names": [
+        "Zach",
+        "Nick"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "names": [
+        "Zach",
+        "Jake"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "names": [
+        "Zach",
+        "Sam"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "names": [
+        "Eli",
+        "Bailey"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "names": [
+        "Eli",
+        "Nick"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "names": [
+        "Eli",
+        "Sam"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 2,
+      "b": 10,
+      "names": [
+        "Eli",
+        "Luke"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "names": [
+        "Stephen",
+        "Bailey"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "names": [
+        "Stephen",
+        "Sam"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "names": [
+        "Stephen",
+        "Quan"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 3,
+      "b": 10,
+      "names": [
+        "Stephen",
+        "Luke"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "names": [
+        "Bailey",
+        "Jake"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "names": [
+        "Bailey",
+        "Quan"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "names": [
+        "Bailey",
+        "Chase"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "names": [
+        "Nick",
+        "Sam"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "names": [
+        "Nick",
+        "Chase"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 5,
+      "b": 10,
+      "names": [
+        "Nick",
+        "Luke"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "names": [
+        "Jake",
+        "Quan"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "names": [
+        "Jake",
+        "Chase"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 6,
+      "b": 10,
+      "names": [
+        "Jake",
+        "Luke"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "names": [
+        "Sam",
+        "Chase"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "names": [
+        "Quan",
+        "Chase"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    },
+    {
+      "a": 8,
+      "b": 10,
+      "names": [
+        "Quan",
+        "Luke"
+      ],
+      "record": [
+        0,
+        0,
+        0
+      ],
+      "meetings": 0,
+      "intensity": 0,
+      "classification": "Ordinary matchup",
+      "dominance": "No active winning streak",
+      "close_games": 0,
+      "championship_bracket_meetings": 0,
+      "streak": 0,
+      "streak_manager": null,
+      "closest": null,
+      "largest": null,
+      "last": null,
+      "history": []
+    }
+  ]
+}
