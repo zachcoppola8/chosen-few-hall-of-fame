@@ -19,25 +19,30 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Refresh finalized data
         if: github.event_name != 'push'
         run: python scripts/update.py
+      - name: Build rivalry center and newspaper packets
+        run: python scripts/media.py
       - name: Save archive
         if: github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/league.json
+          git add data/league.json data/media.json
+          if [ -d data/newspaper ]; then git add data/newspaper/; fi
           git diff --cached --quiet || (git commit -m 'Refresh league archive' && git push)
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - run: |
           mkdir -p _site/data
           cp index.html _site/
           cp data/*.json _site/data/
+          if [ -d data/newspaper ]; then cp -R data/newspaper _site/data/; fi
+          if [ -d newspapers ]; then cp -R newspapers _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

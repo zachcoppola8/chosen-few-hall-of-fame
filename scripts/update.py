@@ -30,7 +30,7 @@ def collect(id):
     for r in rosters:
         rid=r['roster_id']; u=users.get(r['owner_id'],{}); s=r['settings']; names=config['founding_names'] if id==config['league_ids'][0] else {}
         managers.append(dict(id=rid,name=names.get(str(rid),u.get('display_name',f'Team {rid}')),team=(u.get('metadata') or {}).get('team_name',f'Team {rid}').strip(),potential=s.get('ppts',0)+s.get('ppts_decimal',0)/100,official=[s.get('wins',0),s.get('losses',0),s.get('ties',0)]))
-    final=min(18,int(settings.get('last_scored_leg') or 0)); start=int(settings.get('playoff_week_start') or 15); games=[]; tx=[]; weeks=[]; starter_totals=collections.defaultdict(dict)
+    final=min(18,int(settings.get('last_scored_leg') or 0)); start=int(settings.get('playoff_week_start') or 15); games=[]; tx=[]; weeks=[]; starter_totals=collections.defaultdict(dict); player_weeks={}
     for w in range(1,final+1):
         rows=get(f'matchups/{w}'); groups=collections.defaultdict(list)
         for r in rows:
@@ -38,6 +38,16 @@ def collect(id):
         scores={str(r['roster_id']):r['custom_points'] if r.get('custom_points') is not None else r['points'] for r in rows}
         if w<start and (len(scores)!=len(managers) or len(groups)*2!=len(managers)): raise ValueError(f'Incomplete regular week {w}')
         weeks.append(dict(week=w,scores=scores))
+        # Keep only fantasy scoring and lineup status, never full account/player metadata.
+        player_weeks[str(w)]=[]
+        for row in rows:
+            starters={str(pid):pts for pid,pts in zip(row.get('starters') or [],row.get('starters_points') or []) if pid and str(pid)!='0' and pts is not None}
+            pts=row.get('players_points')
+            if not isinstance(pts,dict): continue
+            player_weeks[str(w)].append(dict(roster=row['roster_id'],players=[
+                dict(id=str(pid),name=player_name(pid),points=p,starter=str(pid) in starters)
+                for pid,p in {**pts,**starters}.items() if p is not None and str(pid)!='0']))
+
         # Only regular-season production counts in the season MVP.
         if w<start:
             for row in rows:
@@ -57,6 +67,24 @@ def collect(id):
         for p in fetch('draft/'+did+'/picks','draft_'+did+'_picks'):
             m=p.get('metadata') or {}; drafts.append(dict(draft=did,pick=p['pick_no'],round=p['round'],roster=p.get('roster_id'),player=(' '.join([m.get('first_name',''),m.get('last_name','')])).strip() or p.get('player_id')))
     bracket=get('winners_bracket'); champion=next((b.get('w') for b in bracket if b.get('p')==1),None)
+    # Future fixtures are schedule only. Never include live/provisional scores.
+    fixtures={}
+    last_regular=start-1
+    future_weeks=list(range(final+1,last_regular+1)) if final<last_regular else ([final+1] if final<min(18,start+2) and not champion else [])
+    for w in future_weeks:
+        try:
+            rows=get(f'matchups/{w}'); groups=collections.defaultdict(list)
+            for row in rows:
+                if row.get('matchup_id') is not None: groups[row['matchup_id']].append(row['roster_id'])
+            pairs=[dict(a=v[0],b=v[1],phase='regular' if w<start else 'postseason') for v in groups.values() if len(v)==2]
+            if w>=start:
+                # Winners bracket placement games are not championship eliminations.
+                for p in pairs:
+                    b=next((b for b in bracket if b.get('r')==w-start+1 and {b.get('t1'),b.get('t2')}=={p['a'],p['b']}),None)
+                    p['stakes']='Championship bracket' if b and b.get('p') in (None,1) else 'Placement / consolation'
+            if pairs: fixtures[str(w)]=pairs
+        except Exception as exc:
+            print(f'Optional schedule for week {w} unavailable: {exc}')
     for m in managers:
         rid=m['id']; own=[(g['sa'],g['sb']) if g['a']==rid else (g['sb'],g['sa']) for g in games if g['phase']=='regular' and rid in (g['a'],g['b'])]; vals=[a for a,b in own]; wins=sum(a>b for a,b in own); losses=sum(a<b for a,b in own); ties=len(own)-wins-losses
         if [wins,losses,ties]!=m['official']: raise ValueError(f'Standings mismatch {rid}: {wins,losses,ties} vs {m["official"]}')
@@ -76,7 +104,7 @@ def collect(id):
     player_ids={pid for t in tx for field in ('adds','drops') for pid in (t.get(field) or {})}
     # Do not put the full NFL directory or Sleeper account metadata in the public archive.
     player_names={pid:player_name(pid) for pid in player_ids}
-    return season,dict(starter_totals=extras,player_names=player_names,id=id,final_week=final,playoff_start=start,managers=managers,games=games,transactions=tx,drafts=drafts,bracket=bracket,champion=champion)
+    return season,dict(starter_totals=extras,player_names=player_names,player_weeks=player_weeks,fixtures=fixtures,playoff_teams=settings.get('playoff_teams'),playoff_seed_type=settings.get('playoff_seed_type'),playoff_round_type=settings.get('playoff_round_type'),id=id,final_week=final,playoff_start=start,managers=managers,games=games,transactions=tx,drafts=drafts,bracket=bracket,champion=champion)
 for id in config['league_ids']:
     season,data=collect(id)
     if season in old['seasons'] and old['seasons'][season]['final_week']>data['final_week']: raise ValueError('Refusing to replace newer archive')
