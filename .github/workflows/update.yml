@@ -36,6 +36,11 @@ jobs:
           git add data/league.json data/media.json
           if [ -d data/newspaper ]; then git add data/newspaper/; fi
           git diff --cached --quiet || (git commit -m 'Refresh league archive' && git push)
+      - name: Install optional media PDF renderer
+        continue-on-error: true
+        run: python -m pip install "reportlab>=4.4,<5"
+      - name: Index published newspapers and render PDF data packets
+        run: python scripts/newspaper_archive.py
       - uses: actions/configure-pages@v6
       - run: |
           mkdir -p _site/data
