@@ -1278,127 +1278,128 @@
         ]
       },
       "player_names": {
-        "8150": "Kyren Williams",
-        "2505": "Darren Waller",
-        "8180": "Jalen Nailor",
-        "9754": "Quentin Johnston",
-        "12469": "Dylan Sampson",
-        "5854": "Drew Lock",
-        "12542": "Efton Chism III",
-        "11439": "Jaleel McLaughlin",
-        "11583": "Jonathon Brooks",
-        "9229": "Anthony Richardson Sr.",
-        "13405": "Kaytron Allen",
-        "13337": "Emmett Johnson",
-        "11643": "Jaylen Wright",
-        "8205": "Isiah Pacheco",
-        "9224": "Chase Brown",
-        "13394": "Josh Cameron",
-        "1479": "Keenan Allen",
-        "6130": "Devin Singletary",
-        "11637": "Keon Coleman",
-        "8210": "Chig Okonkwo",
-        "11565": "J.J. McCarthy",
-        "9486": "Dontayvion Wicks",
-        "7571": "Rashod Bateman",
-        "12540": "Chimere Dike",
-        "13424": "Seth McGowan",
-        "11655": "Tyrone Tracy Jr.",
-        "9225": "Tank Bigsby",
-        "6786": "CeeDee Lamb",
-        "4454": "Kendrick Bourne",
-        "12494": "Kyle McCord",
-        "12507": "Omarion Hampton",
-        "13268": "Elijah Sarratt",
-        "11624": "Xavier Worthy",
-        "12524": "Shedeur Sanders",
-        "7600": "Pat Freiermuth",
-        "1166": "Kirk Cousins",
-        "6768": "Tua Tagovailoa",
-        "13150": "Darius Cooper",
-        "11638": "Ricky Pearsall",
-        "10213": "Tre Tucker",
-        "11610": "Malik Washington",
-        "8161": "Malik Willis",
-        "13425": "Jalon Daniels",
-        "9757": "Kendre Miller",
-        "11581": "MarShawn Lloyd",
-        "13269": "Fernando Mendoza",
-        "8800": "Malik Davis",
-        "4993": "Mike Gesicki",
-        "11729": "Sione Vaki",
-        "11292": "Tommy DeVito",
-        "3321": "Tyreek Hill",
-        "7567": "Kenny Gainwell",
-        "2307": "Marcus Mariota",
-        "11579": "Audric Estime",
-        "12509": "Tre' Harris",
-        "4066": "Evan Engram",
-        "8154": "Brian Robinson Jr.",
-        "8137": "George Pickens",
-        "5849": "Kyler Murray",
-        "10218": "Xavier Hutchinson",
-        "13346": "Denzel Boston",
-        "13317": "Ted Hurst III",
-        "9506": "Sean Tucker",
-        "13305": "Mike Washington Jr.",
-        "13264": "Dohnte Meyers",
-        "5870": "Daniel Jones",
-        "3257": "Jacoby Brissett",
-        "11563": "Bo Nix",
-        "13320": "Zachariah Branch",
-        "4177": "Mack Hollins",
-        "9230": "Tanner McKee",
-        "11435": "Emanuel Wilson",
-        "6011": "Gardner Minshew II",
-        "8676": "Rashid Shaheed",
-        "96": "Aaron Rodgers",
-        "11584": "Bucky Irving",
-        "7547": "Amon-Ra St. Brown",
-        "12718": "Konata Mumpfield",
-        "12493": "Oronde Gadsden",
-        "7083": "Tyler Huntley",
-        "3161": "Carson Wentz",
-        "13287": "Jeremiyah Love",
-        "13296": "Caleb Douglas",
-        "12514": "Emeka Egbuka",
-        "11625": "Adonai Mitchell",
-        "11559": "Michael Penix Jr.",
-        "9228": "Bryce Young",
-        "9482": "Michael Mayer",
-        "13311": "Chris Bell",
-        "10222": "Jayden Reed",
-        "6819": "Michael Pittman Jr.",
-        "11557": "Joe Milton",
-        "4972": "Mason Rudolph",
-        "12492": "Pat Bryant",
-        "9502": "Tank Dell",
-        "13414": "Kaelon Black",
-        "13413": "Cyrus Allen",
-        "2078": "Odell Beckham Jr.",
-        "12495": "Ollie Gordon II",
-        "5927": "Terry McLaurin",
-        "6806": "J.K. Dobbins",
-        "3634": "Kalif Raymond",
-        "13274": "Germie Bernard",
         "4035": "Alvin Kamara",
-        "5001": "Dalton Schultz",
-        "13349": "Eli Stowers",
-        "8129": "Dameon Pierce",
+        "13394": "Josh Cameron",
+        "11563": "Bo Nix",
+        "10218": "Xavier Hutchinson",
         "13333": "Deion Burks",
-        "11630": "Roman Wilson",
-        "12491": "Corey Kiner",
-        "1373": "Geno Smith",
-        "9501": "DeMario Douglas",
-        "12535": "Isaac TeSlaa",
-        "13288": "Nicholas Singleton",
-        "13322": "Sam Roush",
-        "12472": "Raheim Sanders",
-        "12536": "Jaylin Noel",
-        "11834": "Devaughn Vele",
-        "10219": "Chris Rodriguez Jr.",
+        "9506": "Sean Tucker",
+        "12495": "Ollie Gordon II",
+        "9229": "Anthony Richardson Sr.",
+        "8205": "Isiah Pacheco",
+        "12524": "Shedeur Sanders",
         "11783": "Ryan Flournoy",
-        "4017": "Deshaun Watson"
+        "8137": "George Pickens",
+        "6768": "Tua Tagovailoa",
+        "13346": "Denzel Boston",
+        "9486": "Dontayvion Wicks",
+        "11630": "Roman Wilson",
+        "2505": "Darren Waller",
+        "7600": "Pat Freiermuth",
+        "11643": "Jaylen Wright",
+        "13287": "Jeremiyah Love",
+        "9225": "Tank Bigsby",
+        "12718": "Konata Mumpfield",
+        "12514": "Emeka Egbuka",
+        "3161": "Carson Wentz",
+        "11610": "Malik Washington",
+        "9757": "Kendre Miller",
+        "9502": "Tank Dell",
+        "12542": "Efton Chism III",
+        "13311": "Chris Bell",
+        "1166": "Kirk Cousins",
+        "4972": "Mason Rudolph",
+        "12472": "Raheim Sanders",
+        "11565": "J.J. McCarthy",
+        "5854": "Drew Lock",
+        "9754": "Quentin Johnston",
+        "8161": "Malik Willis",
+        "13269": "Fernando Mendoza",
+        "11729": "Sione Vaki",
+        "5927": "Terry McLaurin",
+        "4177": "Mack Hollins",
+        "9482": "Michael Mayer",
+        "11292": "Tommy DeVito",
+        "13413": "Cyrus Allen",
+        "3634": "Kalif Raymond",
+        "6011": "Gardner Minshew II",
+        "3257": "Jacoby Brissett",
+        "13317": "Ted Hurst III",
+        "5849": "Kyler Murray",
+        "8150": "Kyren Williams",
+        "13274": "Germie Bernard",
+        "9224": "Chase Brown",
+        "5870": "Daniel Jones",
+        "4454": "Kendrick Bourne",
+        "13414": "Kaelon Black",
+        "11557": "Joe Milton",
+        "13288": "Nicholas Singleton",
+        "3321": "Tyreek Hill",
+        "8180": "Jalen Nailor",
+        "13150": "Darius Cooper",
+        "8800": "Malik Davis",
+        "8210": "Chig Okonkwo",
+        "2078": "Odell Beckham Jr.",
+        "11584": "Bucky Irving",
+        "13322": "Sam Roush",
+        "11637": "Keon Coleman",
+        "4017": "Deshaun Watson",
+        "10222": "Jayden Reed",
+        "7567": "Kenny Gainwell",
+        "11834": "Devaughn Vele",
+        "11581": "MarShawn Lloyd",
+        "11439": "Jaleel McLaughlin",
+        "8676": "Rashid Shaheed",
+        "2307": "Marcus Mariota",
+        "13296": "Caleb Douglas",
+        "1373": "Geno Smith",
+        "13264": "Dohnte Meyers",
+        "7547": "Amon-Ra St. Brown",
+        "8129": "Dameon Pierce",
+        "6130": "Devin Singletary",
+        "13268": "Elijah Sarratt",
+        "10219": "Chris Rodriguez Jr.",
+        "13425": "Jalon Daniels",
+        "11559": "Michael Penix Jr.",
+        "13424": "Seth McGowan",
+        "13305": "Mike Washington Jr.",
+        "7083": "Tyler Huntley",
+        "13320": "Zachariah Branch",
+        "11579": "Audric Estime",
+        "4993": "Mike Gesicki",
+        "8154": "Brian Robinson Jr.",
+        "1479": "Keenan Allen",
+        "12536": "Jaylin Noel",
+        "96": "Aaron Rodgers",
+        "6806": "J.K. Dobbins",
+        "7571": "Rashod Bateman",
+        "12493": "Oronde Gadsden",
+        "4066": "Evan Engram",
+        "11625": "Adonai Mitchell",
+        "12540": "Chimere Dike",
+        "5001": "Dalton Schultz",
+        "11655": "Tyrone Tracy Jr.",
+        "10213": "Tre Tucker",
+        "9501": "DeMario Douglas",
+        "6819": "Michael Pittman Jr.",
+        "13670": "Harrison Wallace III",
+        "11624": "Xavier Worthy",
+        "12507": "Omarion Hampton",
+        "13349": "Eli Stowers",
+        "12494": "Kyle McCord",
+        "12535": "Isaac TeSlaa",
+        "12469": "Dylan Sampson",
+        "9228": "Bryce Young",
+        "12492": "Pat Bryant",
+        "13405": "Kaytron Allen",
+        "6786": "CeeDee Lamb",
+        "11435": "Emanuel Wilson",
+        "12509": "Tre' Harris",
+        "13337": "Emmett Johnson",
+        "9230": "Tanner McKee",
+        "12491": "Corey Kiner",
+        "11583": "Jonathon Brooks",
+        "11638": "Ricky Pearsall"
       },
       "player_weeks": {
         "1": [
@@ -18946,41 +18947,1272 @@
               }
             ]
           }
-        ]
-      },
-      "fixtures": {
+        ],
         "15": [
           {
-            "a": 2,
-            "b": 5,
-            "phase": "postseason",
-            "stakes": "Placement / consolation"
+            "roster": 1,
+            "players": [
+              {
+                "id": "10859",
+                "name": "Sam LaPorta",
+                "points": 6.3,
+                "starter": true
+              },
+              {
+                "id": "11637",
+                "name": "Keon Coleman",
+                "points": 11.3,
+                "starter": false
+              },
+              {
+                "id": "12484",
+                "name": "Jayden Higgins",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "12492",
+                "name": "Pat Bryant",
+                "points": 21.4,
+                "starter": false
+              },
+              {
+                "id": "12519",
+                "name": "Luther Burden III",
+                "points": 21.2,
+                "starter": true
+              },
+              {
+                "id": "12527",
+                "name": "Ashton Jeanty",
+                "points": 22.5,
+                "starter": true
+              },
+              {
+                "id": "13281",
+                "name": "Jordyn Tyson",
+                "points": 7.8,
+                "starter": false
+              },
+              {
+                "id": "13287",
+                "name": "Jeremiyah Love",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "13298",
+                "name": "KC Concepcion Jr.",
+                "points": 5.6,
+                "starter": false
+              },
+              {
+                "id": "13670",
+                "name": "Harrison Wallace III",
+                "points": 19.4,
+                "starter": false
+              },
+              {
+                "id": "1373",
+                "name": "Geno Smith",
+                "points": 13.34,
+                "starter": false
+              },
+              {
+                "id": "4046",
+                "name": "Patrick Mahomes",
+                "points": 6.46,
+                "starter": true
+              },
+              {
+                "id": "5927",
+                "name": "Terry McLaurin",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "6786",
+                "name": "CeeDee Lamb",
+                "points": 4.1,
+                "starter": true
+              },
+              {
+                "id": "7525",
+                "name": "DeVonta Smith",
+                "points": 19.9,
+                "starter": true
+              },
+              {
+                "id": "8131",
+                "name": "Isaiah Likely",
+                "points": 4.0,
+                "starter": true
+              },
+              {
+                "id": "9221",
+                "name": "Jahmyr Gibbs",
+                "points": 30.2,
+                "starter": false
+              },
+              {
+                "id": "9229",
+                "name": "Anthony Richardson Sr.",
+                "points": 16.4,
+                "starter": false
+              },
+              {
+                "id": "9506",
+                "name": "Sean Tucker",
+                "points": 21.3,
+                "starter": false
+              },
+              {
+                "id": "9753",
+                "name": "Zach Charbonnet",
+                "points": 7.7,
+                "starter": true
+              },
+              {
+                "id": "9758",
+                "name": "C.J. Stroud",
+                "points": 10.9,
+                "starter": true
+              }
+            ]
           },
           {
-            "a": 3,
-            "b": 10,
-            "phase": "postseason",
-            "stakes": "Placement / consolation"
+            "roster": 2,
+            "players": [
+              {
+                "id": "10213",
+                "name": "Tre Tucker",
+                "points": 9.5,
+                "starter": false
+              },
+              {
+                "id": "11635",
+                "name": "Ladd McConkey",
+                "points": 4.3,
+                "starter": true
+              },
+              {
+                "id": "12514",
+                "name": "Emeka Egbuka",
+                "points": 4.1,
+                "starter": true
+              },
+              {
+                "id": "12524",
+                "name": "Shedeur Sanders",
+                "points": 6.52,
+                "starter": true
+              },
+              {
+                "id": "12533",
+                "name": "Jacory Croskey-Merritt",
+                "points": 1.4,
+                "starter": true
+              },
+              {
+                "id": "12545",
+                "name": "Tyler Shough",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "13274",
+                "name": "Germie Bernard",
+                "points": 10.6,
+                "starter": false
+              },
+              {
+                "id": "13286",
+                "name": "Jadarian Price",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "13293",
+                "name": "Ja'Kobi Lane",
+                "points": 10.3,
+                "starter": false
+              },
+              {
+                "id": "13301",
+                "name": "Antonio Williams",
+                "points": 14.6,
+                "starter": false
+              },
+              {
+                "id": "13337",
+                "name": "Emmett Johnson",
+                "points": 1.9,
+                "starter": false
+              },
+              {
+                "id": "13402",
+                "name": "Skyler Bell",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "13421",
+                "name": "Eli Raridon",
+                "points": 16.5,
+                "starter": true
+              },
+              {
+                "id": "7523",
+                "name": "Trevor Lawrence",
+                "points": 0.0,
+                "starter": true
+              },
+              {
+                "id": "8137",
+                "name": "George Pickens",
+                "points": 14.0,
+                "starter": true
+              },
+              {
+                "id": "8138",
+                "name": "James Cook III",
+                "points": 11.5,
+                "starter": true
+              },
+              {
+                "id": "9484",
+                "name": "Tucker Kraft",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "9487",
+                "name": "Parker Washington",
+                "points": 8.3,
+                "starter": true
+              },
+              {
+                "id": "9502",
+                "name": "Tank Dell",
+                "points": 11.8,
+                "starter": false
+              }
+            ]
           },
           {
-            "a": 6,
-            "b": 9,
-            "phase": "postseason",
-            "stakes": "Championship bracket"
+            "roster": 3,
+            "players": [
+              {
+                "id": "11564",
+                "name": "Drake Maye",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "11584",
+                "name": "Bucky Irving",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "11620",
+                "name": "Rome Odunze",
+                "points": 15.2,
+                "starter": true
+              },
+              {
+                "id": "11625",
+                "name": "Adonai Mitchell",
+                "points": 6.9,
+                "starter": false
+              },
+              {
+                "id": "12489",
+                "name": "RJ Harvey",
+                "points": 11.7,
+                "starter": true
+              },
+              {
+                "id": "12506",
+                "name": "Harold Fannin Jr.",
+                "points": 18.4,
+                "starter": true
+              },
+              {
+                "id": "12507",
+                "name": "Omarion Hampton",
+                "points": 8.6,
+                "starter": true
+              },
+              {
+                "id": "12526",
+                "name": "Tetairoa McMillan",
+                "points": 34.1,
+                "starter": true
+              },
+              {
+                "id": "12540",
+                "name": "Chimere Dike",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "12542",
+                "name": "Efton Chism III",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "13317",
+                "name": "Ted Hurst III",
+                "points": 3.9,
+                "starter": false
+              },
+              {
+                "id": "13394",
+                "name": "Josh Cameron",
+                "points": 4.5,
+                "starter": false
+              },
+              {
+                "id": "13414",
+                "name": "Kaelon Black",
+                "points": 9.1,
+                "starter": false
+              },
+              {
+                "id": "4892",
+                "name": "Baker Mayfield",
+                "points": 5.88,
+                "starter": true
+              },
+              {
+                "id": "5022",
+                "name": "Dallas Goedert",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "7543",
+                "name": "Travis Etienne Jr.",
+                "points": 14.4,
+                "starter": true
+              },
+              {
+                "id": "7611",
+                "name": "Rhamondre Stevenson",
+                "points": 16.4,
+                "starter": true
+              },
+              {
+                "id": "9228",
+                "name": "Bryce Young",
+                "points": 30.5,
+                "starter": true
+              },
+              {
+                "id": "9501",
+                "name": "DeMario Douglas",
+                "points": 4.5,
+                "starter": false
+              }
+            ]
           },
           {
-            "a": 7,
-            "b": 8,
-            "phase": "postseason",
-            "stakes": "Championship bracket"
+            "roster": 4,
+            "players": [
+              {
+                "id": "10236",
+                "name": "Dalton Kincaid",
+                "points": 1.6,
+                "starter": false
+              },
+              {
+                "id": "11576",
+                "name": "Braelon Allen",
+                "points": 20.6,
+                "starter": false
+              },
+              {
+                "id": "11631",
+                "name": "Brian Thomas Jr.",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "11646",
+                "name": "Jalen Coker",
+                "points": 4.8,
+                "starter": true
+              },
+              {
+                "id": "12512",
+                "name": "Quinshon Judkins",
+                "points": 0.0,
+                "starter": true
+              },
+              {
+                "id": "13272",
+                "name": "Carson Beck",
+                "points": 13.54,
+                "starter": false
+              },
+              {
+                "id": "1466",
+                "name": "Travis Kelce",
+                "points": 11.2,
+                "starter": true
+              },
+              {
+                "id": "3214",
+                "name": "Hunter Henry",
+                "points": 15.0,
+                "starter": false
+              },
+              {
+                "id": "5846",
+                "name": "DK Metcalf",
+                "points": 12.7,
+                "starter": false
+              },
+              {
+                "id": "5967",
+                "name": "Tony Pollard",
+                "points": 17.8,
+                "starter": false
+              },
+              {
+                "id": "6770",
+                "name": "Joe Burrow",
+                "points": 17.18,
+                "starter": true
+              },
+              {
+                "id": "7547",
+                "name": "Amon-Ra St. Brown",
+                "points": 6.4,
+                "starter": true
+              },
+              {
+                "id": "7564",
+                "name": "Ja'Marr Chase",
+                "points": 27.1,
+                "starter": true
+              },
+              {
+                "id": "7569",
+                "name": "Nico Collins",
+                "points": 8.7,
+                "starter": true
+              },
+              {
+                "id": "8167",
+                "name": "Christian Watson",
+                "points": 17.6,
+                "starter": false
+              },
+              {
+                "id": "8183",
+                "name": "Brock Purdy",
+                "points": 23.58,
+                "starter": true
+              },
+              {
+                "id": "9224",
+                "name": "Chase Brown",
+                "points": 11.1,
+                "starter": true
+              },
+              {
+                "id": "9226",
+                "name": "De'Von Achane",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "9757",
+                "name": "Kendre Miller",
+                "points": 0.0,
+                "starter": false
+              }
+            ]
+          },
+          {
+            "roster": 5,
+            "players": [
+              {
+                "id": "10219",
+                "name": "Chris Rodriguez Jr.",
+                "points": 1.5,
+                "starter": false
+              },
+              {
+                "id": "11557",
+                "name": "Joe Milton",
+                "points": 22.8,
+                "starter": false
+              },
+              {
+                "id": "11560",
+                "name": "Caleb Williams",
+                "points": 32.54,
+                "starter": true
+              },
+              {
+                "id": "11604",
+                "name": "Brock Bowers",
+                "points": 20.0,
+                "starter": true
+              },
+              {
+                "id": "11638",
+                "name": "Ricky Pearsall",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "12495",
+                "name": "Ollie Gordon II",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "13269",
+                "name": "Fernando Mendoza",
+                "points": 28.96,
+                "starter": true
+              },
+              {
+                "id": "13275",
+                "name": "Ty Simpson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "13279",
+                "name": "Carnell Tate",
+                "points": 5.1,
+                "starter": true
+              },
+              {
+                "id": "13296",
+                "name": "Caleb Douglas",
+                "points": 3.6,
+                "starter": false
+              },
+              {
+                "id": "13322",
+                "name": "Sam Roush",
+                "points": 5.2,
+                "starter": false
+              },
+              {
+                "id": "13346",
+                "name": "Denzel Boston",
+                "points": 2.6,
+                "starter": true
+              },
+              {
+                "id": "13417",
+                "name": "De'Zhaun Stribling",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "4866",
+                "name": "Saquon Barkley",
+                "points": 7.6,
+                "starter": true
+              },
+              {
+                "id": "4983",
+                "name": "DJ Moore",
+                "points": 29.3,
+                "starter": true
+              },
+              {
+                "id": "5892",
+                "name": "David Montgomery",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "7021",
+                "name": "Rico Dowdle",
+                "points": 6.8,
+                "starter": false
+              },
+              {
+                "id": "8150",
+                "name": "Kyren Williams",
+                "points": 13.9,
+                "starter": true
+              },
+              {
+                "id": "9480",
+                "name": "Brenton Strange",
+                "points": 4.0,
+                "starter": false
+              },
+              {
+                "id": "9482",
+                "name": "Michael Mayer",
+                "points": 3.8,
+                "starter": false
+              },
+              {
+                "id": "9997",
+                "name": "Zay Flowers",
+                "points": 10.4,
+                "starter": true
+              }
+            ]
+          },
+          {
+            "roster": 6,
+            "players": [
+              {
+                "id": "10229",
+                "name": "Rashee Rice",
+                "points": 2.7,
+                "starter": false
+              },
+              {
+                "id": "11292",
+                "name": "Tommy DeVito",
+                "points": 16.4,
+                "starter": false
+              },
+              {
+                "id": "11565",
+                "name": "J.J. McCarthy",
+                "points": 8.52,
+                "starter": true
+              },
+              {
+                "id": "11566",
+                "name": "Jayden Daniels",
+                "points": 15.78,
+                "starter": true
+              },
+              {
+                "id": "11618",
+                "name": "Jalen McMillan",
+                "points": 4.5,
+                "starter": false
+              },
+              {
+                "id": "12502",
+                "name": "Gunnar Helm",
+                "points": 15.6,
+                "starter": false
+              },
+              {
+                "id": "12518",
+                "name": "Tyler Warren",
+                "points": 12.5,
+                "starter": false
+              },
+              {
+                "id": "13345",
+                "name": "Jonah Coleman",
+                "points": 18.2,
+                "starter": true
+              },
+              {
+                "id": "2133",
+                "name": "Davante Adams",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "2216",
+                "name": "Mike Evans",
+                "points": 15.6,
+                "starter": true
+              },
+              {
+                "id": "4034",
+                "name": "Christian McCaffrey",
+                "points": 28.2,
+                "starter": true
+              },
+              {
+                "id": "4199",
+                "name": "Aaron Jones Sr.",
+                "points": 9.3,
+                "starter": false
+              },
+              {
+                "id": "4217",
+                "name": "George Kittle",
+                "points": 13.8,
+                "starter": true
+              },
+              {
+                "id": "4881",
+                "name": "Lamar Jackson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "5045",
+                "name": "Courtland Sutton",
+                "points": 3.6,
+                "starter": false
+              },
+              {
+                "id": "5850",
+                "name": "Josh Jacobs",
+                "points": 17.5,
+                "starter": true
+              },
+              {
+                "id": "6801",
+                "name": "Tee Higgins",
+                "points": 21.6,
+                "starter": true
+              },
+              {
+                "id": "8112",
+                "name": "Drake London",
+                "points": 0.0,
+                "starter": true
+              },
+              {
+                "id": "8132",
+                "name": "Tyler Allgeier",
+                "points": 6.4,
+                "starter": false
+              },
+              {
+                "id": "9508",
+                "name": "Tyjae Spears",
+                "points": 0.0,
+                "starter": false
+              }
+            ]
+          },
+          {
+            "roster": 7,
+            "players": [
+              {
+                "id": "11624",
+                "name": "Xavier Worthy",
+                "points": 2.2,
+                "starter": false
+              },
+              {
+                "id": "12517",
+                "name": "Colston Loveland",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "12530",
+                "name": "Travis Hunter",
+                "points": 1.6,
+                "starter": false
+              },
+              {
+                "id": "12718",
+                "name": "Konata Mumpfield",
+                "points": 16.9,
+                "starter": false
+              },
+              {
+                "id": "13285",
+                "name": "Malachi Fields",
+                "points": 1.5,
+                "starter": false
+              },
+              {
+                "id": "13294",
+                "name": "Makai Lemon",
+                "points": 10.4,
+                "starter": false
+              },
+              {
+                "id": "13424",
+                "name": "Seth McGowan",
+                "points": 11.5,
+                "starter": false
+              },
+              {
+                "id": "2449",
+                "name": "Stefon Diggs",
+                "points": 12.4,
+                "starter": true
+              },
+              {
+                "id": "3198",
+                "name": "Derrick Henry",
+                "points": 13.4,
+                "starter": true
+              },
+              {
+                "id": "3294",
+                "name": "Dak Prescott",
+                "points": 28.04,
+                "starter": false
+              },
+              {
+                "id": "421",
+                "name": "Matthew Stafford",
+                "points": 15.0,
+                "starter": true
+              },
+              {
+                "id": "4943",
+                "name": "Sam Darnold",
+                "points": 16.74,
+                "starter": true
+              },
+              {
+                "id": "5859",
+                "name": "A.J. Brown",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "6813",
+                "name": "Jonathan Taylor",
+                "points": 9.6,
+                "starter": true
+              },
+              {
+                "id": "7588",
+                "name": "Javonte Williams",
+                "points": 9.8,
+                "starter": true
+              },
+              {
+                "id": "7594",
+                "name": "Chuba Hubbard",
+                "points": 26.0,
+                "starter": true
+              },
+              {
+                "id": "7600",
+                "name": "Pat Freiermuth",
+                "points": 9.4,
+                "starter": true
+              },
+              {
+                "id": "8134",
+                "name": "Khalil Shakir",
+                "points": 25.0,
+                "starter": true
+              },
+              {
+                "id": "8136",
+                "name": "Rachaad White",
+                "points": 5.4,
+                "starter": false
+              },
+              {
+                "id": "8142",
+                "name": "Alec Pierce",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "9493",
+                "name": "Puka Nacua",
+                "points": 0.0,
+                "starter": false
+              }
+            ]
+          },
+          {
+            "roster": 8,
+            "players": [
+              {
+                "id": "11559",
+                "name": "Michael Penix Jr.",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "1166",
+                "name": "Kirk Cousins",
+                "points": 19.78,
+                "starter": true
+              },
+              {
+                "id": "13276",
+                "name": "Omar Cooper Jr.",
+                "points": 2.4,
+                "starter": false
+              },
+              {
+                "id": "13311",
+                "name": "Chris Bell",
+                "points": 4.9,
+                "starter": false
+              },
+              {
+                "id": "1479",
+                "name": "Keenan Allen",
+                "points": 3.3,
+                "starter": false
+              },
+              {
+                "id": "3163",
+                "name": "Jared Goff",
+                "points": 6.58,
+                "starter": true
+              },
+              {
+                "id": "4066",
+                "name": "Evan Engram",
+                "points": 5.0,
+                "starter": false
+              },
+              {
+                "id": "4972",
+                "name": "Mason Rudolph",
+                "points": 16.26,
+                "starter": false
+              },
+              {
+                "id": "4993",
+                "name": "Mike Gesicki",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "5872",
+                "name": "Deebo Samuel Sr.",
+                "points": 9.5,
+                "starter": true
+              },
+              {
+                "id": "6904",
+                "name": "Jalen Hurts",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "7002",
+                "name": "Juwan Johnson",
+                "points": 11.5,
+                "starter": false
+              },
+              {
+                "id": "7526",
+                "name": "Jaylen Waddle",
+                "points": 10.4,
+                "starter": true
+              },
+              {
+                "id": "7553",
+                "name": "Kyle Pitts Sr.",
+                "points": 17.7,
+                "starter": false
+              },
+              {
+                "id": "8130",
+                "name": "Trey McBride",
+                "points": 13.1,
+                "starter": true
+              },
+              {
+                "id": "8144",
+                "name": "Chris Olave",
+                "points": 19.4,
+                "starter": true
+              },
+              {
+                "id": "8148",
+                "name": "Jameson Williams",
+                "points": 13.8,
+                "starter": true
+              },
+              {
+                "id": "8151",
+                "name": "Kenneth Walker III",
+                "points": 24.8,
+                "starter": true
+              },
+              {
+                "id": "8210",
+                "name": "Chig Okonkwo",
+                "points": 1.9,
+                "starter": false
+              },
+              {
+                "id": "8228",
+                "name": "Jaylen Warren",
+                "points": 4.9,
+                "starter": false
+              },
+              {
+                "id": "9509",
+                "name": "Bijan Robinson",
+                "points": 11.5,
+                "starter": true
+              }
+            ]
+          },
+          {
+            "roster": 9,
+            "players": [
+              {
+                "id": "10232",
+                "name": "Michael Wilson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "11563",
+                "name": "Bo Nix",
+                "points": 23.04,
+                "starter": false
+              },
+              {
+                "id": "11581",
+                "name": "MarShawn Lloyd",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "11603",
+                "name": "AJ Barner",
+                "points": 8.0,
+                "starter": false
+              },
+              {
+                "id": "11628",
+                "name": "Marvin Harrison Jr.",
+                "points": 15.8,
+                "starter": false
+              },
+              {
+                "id": "11834",
+                "name": "Devaughn Vele",
+                "points": 0.0,
+                "starter": true
+              },
+              {
+                "id": "12481",
+                "name": "Cam Skattebo",
+                "points": 19.2,
+                "starter": true
+              },
+              {
+                "id": "12501",
+                "name": "Matthew Golden",
+                "points": 8.4,
+                "starter": true
+              },
+              {
+                "id": "12508",
+                "name": "Jaxson Dart",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "12522",
+                "name": "Cam Ward",
+                "points": 18.76,
+                "starter": true
+              },
+              {
+                "id": "4017",
+                "name": "Deshaun Watson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "4037",
+                "name": "Chris Godwin Jr.",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "5001",
+                "name": "Dalton Schultz",
+                "points": 8.6,
+                "starter": true
+              },
+              {
+                "id": "6794",
+                "name": "Justin Jefferson",
+                "points": 19.4,
+                "starter": true
+              },
+              {
+                "id": "6804",
+                "name": "Jordan Love",
+                "points": 27.3,
+                "starter": true
+              },
+              {
+                "id": "8110",
+                "name": "Jake Ferguson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "8121",
+                "name": "Romeo Doubs",
+                "points": 5.7,
+                "starter": false
+              },
+              {
+                "id": "8155",
+                "name": "Breece Hall",
+                "points": 5.9,
+                "starter": false
+              },
+              {
+                "id": "8408",
+                "name": "Jordan Mason",
+                "points": 3.8,
+                "starter": true
+              },
+              {
+                "id": "9488",
+                "name": "Jaxon Smith-Njigba",
+                "points": 17.5,
+                "starter": true
+              },
+              {
+                "id": "9511",
+                "name": "Keaton Mitchell",
+                "points": 1.9,
+                "starter": false
+              }
+            ]
+          },
+          {
+            "roster": 10,
+            "players": [
+              {
+                "id": "11586",
+                "name": "Blake Corum",
+                "points": 23.4,
+                "starter": true
+              },
+              {
+                "id": "11632",
+                "name": "Malik Nabers",
+                "points": 21.4,
+                "starter": true
+              },
+              {
+                "id": "12474",
+                "name": "Woody Marks",
+                "points": 4.6,
+                "starter": true
+              },
+              {
+                "id": "12487",
+                "name": "Terrance Ferguson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "12490",
+                "name": "Bhayshul Tuten",
+                "points": 13.9,
+                "starter": false
+              },
+              {
+                "id": "12529",
+                "name": "TreVeyon Henderson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "12534",
+                "name": "Kyle Monangai",
+                "points": 12.9,
+                "starter": true
+              },
+              {
+                "id": "13330",
+                "name": "Kenyon Sadiq",
+                "points": 14.8,
+                "starter": false
+              },
+              {
+                "id": "2505",
+                "name": "Darren Waller",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "4984",
+                "name": "Josh Allen",
+                "points": 33.54,
+                "starter": true
+              },
+              {
+                "id": "5012",
+                "name": "Mark Andrews",
+                "points": 5.3,
+                "starter": false
+              },
+              {
+                "id": "5844",
+                "name": "T.J. Hockenson",
+                "points": 15.2,
+                "starter": true
+              },
+              {
+                "id": "5947",
+                "name": "Jakobi Meyers",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "6790",
+                "name": "D'Andre Swift",
+                "points": 16.5,
+                "starter": false
+              },
+              {
+                "id": "6797",
+                "name": "Justin Herbert",
+                "points": 22.44,
+                "starter": true
+              },
+              {
+                "id": "8126",
+                "name": "Wan'Dale Robinson",
+                "points": 0.0,
+                "starter": false
+              },
+              {
+                "id": "8146",
+                "name": "Garrett Wilson",
+                "points": 17.7,
+                "starter": true
+              },
+              {
+                "id": "9500",
+                "name": "Josh Downs",
+                "points": 1.6,
+                "starter": false
+              },
+              {
+                "id": "9756",
+                "name": "Jordan Addison",
+                "points": 23.6,
+                "starter": true
+              }
+            ]
           }
         ]
       },
+      "fixtures": {},
       "playoff_teams": 6,
       "playoff_seed_type": 0,
       "playoff_round_type": 0,
       "id": "1395149450673930240",
-      "final_week": 14,
+      "final_week": 15,
       "playoff_start": 15,
       "managers": [
         {
@@ -19017,7 +20249,7 @@
           ],
           "transactions": {
             "waiver": 8,
-            "free_agent": 5,
+            "free_agent": 6,
             "trade": 3
           }
         },
@@ -19920,6 +21152,38 @@
           "sa": 142.28,
           "sb": 149.52,
           "phase": "regular"
+        },
+        {
+          "week": 15,
+          "a": 2,
+          "b": 5,
+          "sa": 66.62,
+          "sb": 150.4,
+          "phase": "postseason"
+        },
+        {
+          "week": 15,
+          "a": 3,
+          "b": 10,
+          "sa": 155.18,
+          "sb": 174.78,
+          "phase": "postseason"
+        },
+        {
+          "week": 15,
+          "a": 6,
+          "b": 9,
+          "sa": 139.2,
+          "sb": 122.96,
+          "phase": "postseason"
+        },
+        {
+          "week": 15,
+          "a": 7,
+          "b": 8,
+          "sa": 137.34,
+          "sb": 128.86,
+          "phase": "postseason"
         }
       ],
       "transactions": [
@@ -21682,6 +22946,21 @@
           },
           "drops": null,
           "picks": []
+        },
+        {
+          "id": "1440417657978388480",
+          "week": 15,
+          "type": "free_agent",
+          "rosters": [
+            1
+          ],
+          "adds": {
+            "13670": 1
+          },
+          "drops": {
+            "11783": 1
+          },
+          "picks": []
         }
       ],
       "drafts": [
@@ -23104,6 +24383,6 @@
       "champion": null
     }
   },
-  "updated": "2026-12-19T21:13:29.966417+00:00",
+  "updated": "2026-12-22T15:36:22.842298+00:00",
   "source": "Sleeper API"
 }
