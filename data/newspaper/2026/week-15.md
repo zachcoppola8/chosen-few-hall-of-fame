@@ -2,7 +2,7 @@
 
 Latest finalized edition
 
-Source: Sleeper API; archive timestamp: 2026-12-22T15:36:22.842298+00:00.
+Source: Sleeper API; archive timestamp: 2026-12-23T15:36:56.576411+00:00.
 
 Verified mapped identities across seasons only; otherwise season-specific
 
@@ -60,7 +60,15 @@ Confirmed championship bracket qualification
 
 Upcoming week 16 — matchups are schedule only, not live scores.
 
-- No confirmed upcoming fixtures available. Do not invent a matchup.
+- FEATURED: Zach vs Jake (Championship bracket); intensity 24/100; Ordinary matchup. Prior series: 0–2 (Zach perspective). Closest prior meeting: 0.32 points. Jake has won the last 2 meeting(s); Zach has a chance for revenge. Championship bracket implications.
+
+- Bailey vs Sam (Championship bracket); intensity 24/100; Ordinary matchup. Prior series: 0–2 (Bailey perspective). Closest prior meeting: 0.68 points. Sam has won the last 2 meeting(s); Bailey has a chance for revenge. Championship bracket implications.
+
+- Eli vs Stephen (Placement / consolation); intensity 37/100; Building rivalry. Prior series: 1–1 (Eli perspective). Closest prior meeting: 15.10 points. Stephen has won the last 1 meeting(s); Eli has a chance for revenge.
+
+- Nick vs Luke (Placement / consolation); intensity 6/100; Ordinary matchup. Prior series: 1–0 (Nick perspective). Closest prior meeting: 17.94 points. Nick has won the last 1 meeting(s); Luke has a chance for revenge.
+
+- Quan vs Chase (Placement / consolation); intensity 6/100; Ordinary matchup. Prior series: 1–0 (Quan perspective). Closest prior meeting: 28.76 points. Quan has won the last 1 meeting(s); Chase has a chance for revenge.
 
 ## Historical storylines
 

@@ -8,7 +8,7 @@
         "week": 15,
         "source": "Sleeper API",
         "edition_status": "Latest finalized edition",
-        "source_updated": "2026-12-22T15:36:22.842298+00:00",
+        "source_updated": "2026-12-23T15:36:56.576411+00:00",
         "identity_scope": "Verified mapped identities across seasons only; otherwise season-specific",
         "next_week": 16,
         "rankings": [
@@ -238,8 +238,501 @@
             "stakes": "Championship elimination"
           }
         ],
-        "featured": null,
-        "upcoming": [],
+        "featured": {
+          "a": 1,
+          "b": 6,
+          "phase": "postseason",
+          "stakes": "Championship bracket",
+          "rivalry": {
+            "a": 1,
+            "b": 6,
+            "names": [
+              "Zach",
+              "Jake"
+            ],
+            "record": [
+              0,
+              2,
+              0
+            ],
+            "meetings": 2,
+            "intensity": 24,
+            "classification": "Ordinary matchup",
+            "dominance": "Jake dominates the series (2 of 2)",
+            "close_games": 1,
+            "championship_bracket_meetings": 0,
+            "streak": 2,
+            "streak_manager": 6,
+            "closest": {
+              "week": 14,
+              "a": 1,
+              "b": 6,
+              "sa": 105.48,
+              "sb": 105.8,
+              "phase": "regular",
+              "season": "2026",
+              "stakes": "Regular season"
+            },
+            "largest": {
+              "week": 5,
+              "a": 1,
+              "b": 6,
+              "sa": 114.62,
+              "sb": 169.06,
+              "phase": "regular",
+              "season": "2026",
+              "stakes": "Regular season"
+            },
+            "last": {
+              "week": 14,
+              "a": 1,
+              "b": 6,
+              "sa": 105.48,
+              "sb": 105.8,
+              "phase": "regular",
+              "season": "2026",
+              "stakes": "Regular season"
+            },
+            "history": [
+              {
+                "week": 5,
+                "a": 1,
+                "b": 6,
+                "sa": 114.62,
+                "sb": 169.06,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              {
+                "week": 14,
+                "a": 1,
+                "b": 6,
+                "sa": 105.48,
+                "sb": 105.8,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              }
+            ]
+          },
+          "priority": 54,
+          "reasons": [
+            "Prior series: 0–2 (Zach perspective).",
+            "Closest prior meeting: 0.32 points.",
+            "Jake has won the last 2 meeting(s); Zach has a chance for revenge.",
+            "Championship bracket implications."
+          ]
+        },
+        "upcoming": [
+          {
+            "a": 1,
+            "b": 6,
+            "phase": "postseason",
+            "stakes": "Championship bracket",
+            "rivalry": {
+              "a": 1,
+              "b": 6,
+              "names": [
+                "Zach",
+                "Jake"
+              ],
+              "record": [
+                0,
+                2,
+                0
+              ],
+              "meetings": 2,
+              "intensity": 24,
+              "classification": "Ordinary matchup",
+              "dominance": "Jake dominates the series (2 of 2)",
+              "close_games": 1,
+              "championship_bracket_meetings": 0,
+              "streak": 2,
+              "streak_manager": 6,
+              "closest": {
+                "week": 14,
+                "a": 1,
+                "b": 6,
+                "sa": 105.48,
+                "sb": 105.8,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "largest": {
+                "week": 5,
+                "a": 1,
+                "b": 6,
+                "sa": 114.62,
+                "sb": 169.06,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "last": {
+                "week": 14,
+                "a": 1,
+                "b": 6,
+                "sa": 105.48,
+                "sb": 105.8,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "history": [
+                {
+                  "week": 5,
+                  "a": 1,
+                  "b": 6,
+                  "sa": 114.62,
+                  "sb": 169.06,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                },
+                {
+                  "week": 14,
+                  "a": 1,
+                  "b": 6,
+                  "sa": 105.48,
+                  "sb": 105.8,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                }
+              ]
+            },
+            "priority": 54,
+            "reasons": [
+              "Prior series: 0–2 (Zach perspective).",
+              "Closest prior meeting: 0.32 points.",
+              "Jake has won the last 2 meeting(s); Zach has a chance for revenge.",
+              "Championship bracket implications."
+            ]
+          },
+          {
+            "a": 4,
+            "b": 7,
+            "phase": "postseason",
+            "stakes": "Championship bracket",
+            "rivalry": {
+              "a": 4,
+              "b": 7,
+              "names": [
+                "Bailey",
+                "Sam"
+              ],
+              "record": [
+                0,
+                2,
+                0
+              ],
+              "meetings": 2,
+              "intensity": 24,
+              "classification": "Ordinary matchup",
+              "dominance": "Sam dominates the series (2 of 2)",
+              "close_games": 1,
+              "championship_bracket_meetings": 0,
+              "streak": 2,
+              "streak_manager": 7,
+              "closest": {
+                "week": 2,
+                "a": 4,
+                "b": 7,
+                "sa": 154.36,
+                "sb": 155.04,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "largest": {
+                "week": 11,
+                "a": 4,
+                "b": 7,
+                "sa": 133.4,
+                "sb": 151.48,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "last": {
+                "week": 11,
+                "a": 4,
+                "b": 7,
+                "sa": 133.4,
+                "sb": 151.48,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "history": [
+                {
+                  "week": 2,
+                  "a": 4,
+                  "b": 7,
+                  "sa": 154.36,
+                  "sb": 155.04,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                },
+                {
+                  "week": 11,
+                  "a": 4,
+                  "b": 7,
+                  "sa": 133.4,
+                  "sb": 151.48,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                }
+              ]
+            },
+            "priority": 54,
+            "reasons": [
+              "Prior series: 0–2 (Bailey perspective).",
+              "Closest prior meeting: 0.68 points.",
+              "Sam has won the last 2 meeting(s); Bailey has a chance for revenge.",
+              "Championship bracket implications."
+            ]
+          },
+          {
+            "a": 2,
+            "b": 3,
+            "phase": "postseason",
+            "stakes": "Placement / consolation",
+            "rivalry": {
+              "a": 2,
+              "b": 3,
+              "names": [
+                "Eli",
+                "Stephen"
+              ],
+              "record": [
+                1,
+                1,
+                0
+              ],
+              "meetings": 2,
+              "intensity": 37,
+              "classification": "Building rivalry",
+              "dominance": "Stephen leads the current streak (1)",
+              "close_games": 0,
+              "championship_bracket_meetings": 0,
+              "streak": 1,
+              "streak_manager": 3,
+              "closest": {
+                "week": 3,
+                "a": 2,
+                "b": 3,
+                "sa": 113.84,
+                "sb": 98.74,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "largest": {
+                "week": 12,
+                "a": 2,
+                "b": 3,
+                "sa": 113.54,
+                "sb": 191.88,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "last": {
+                "week": 12,
+                "a": 2,
+                "b": 3,
+                "sa": 113.54,
+                "sb": 191.88,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "history": [
+                {
+                  "week": 3,
+                  "a": 2,
+                  "b": 3,
+                  "sa": 113.84,
+                  "sb": 98.74,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                },
+                {
+                  "week": 12,
+                  "a": 2,
+                  "b": 3,
+                  "sa": 113.54,
+                  "sb": 191.88,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                }
+              ]
+            },
+            "priority": 37,
+            "reasons": [
+              "Prior series: 1–1 (Eli perspective).",
+              "Closest prior meeting: 15.10 points.",
+              "Stephen has won the last 1 meeting(s); Eli has a chance for revenge."
+            ]
+          },
+          {
+            "a": 5,
+            "b": 10,
+            "phase": "postseason",
+            "stakes": "Placement / consolation",
+            "rivalry": {
+              "a": 5,
+              "b": 10,
+              "names": [
+                "Nick",
+                "Luke"
+              ],
+              "record": [
+                1,
+                0,
+                0
+              ],
+              "meetings": 1,
+              "intensity": 6,
+              "classification": "Ordinary matchup",
+              "dominance": "Nick leads the current streak (1)",
+              "close_games": 0,
+              "championship_bracket_meetings": 0,
+              "streak": 1,
+              "streak_manager": 5,
+              "closest": {
+                "week": 9,
+                "a": 5,
+                "b": 10,
+                "sa": 95.52,
+                "sb": 77.58,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "largest": {
+                "week": 9,
+                "a": 5,
+                "b": 10,
+                "sa": 95.52,
+                "sb": 77.58,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "last": {
+                "week": 9,
+                "a": 5,
+                "b": 10,
+                "sa": 95.52,
+                "sb": 77.58,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "history": [
+                {
+                  "week": 9,
+                  "a": 5,
+                  "b": 10,
+                  "sa": 95.52,
+                  "sb": 77.58,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                }
+              ]
+            },
+            "priority": 6,
+            "reasons": [
+              "Prior series: 1–0 (Nick perspective).",
+              "Closest prior meeting: 17.94 points.",
+              "Nick has won the last 1 meeting(s); Luke has a chance for revenge."
+            ]
+          },
+          {
+            "a": 8,
+            "b": 9,
+            "phase": "postseason",
+            "stakes": "Placement / consolation",
+            "rivalry": {
+              "a": 8,
+              "b": 9,
+              "names": [
+                "Quan",
+                "Chase"
+              ],
+              "record": [
+                1,
+                0,
+                0
+              ],
+              "meetings": 1,
+              "intensity": 6,
+              "classification": "Ordinary matchup",
+              "dominance": "Quan leads the current streak (1)",
+              "close_games": 0,
+              "championship_bracket_meetings": 0,
+              "streak": 1,
+              "streak_manager": 8,
+              "closest": {
+                "week": 7,
+                "a": 8,
+                "b": 9,
+                "sa": 152.04,
+                "sb": 123.28,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "largest": {
+                "week": 7,
+                "a": 8,
+                "b": 9,
+                "sa": 152.04,
+                "sb": 123.28,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "last": {
+                "week": 7,
+                "a": 8,
+                "b": 9,
+                "sa": 152.04,
+                "sb": 123.28,
+                "phase": "regular",
+                "season": "2026",
+                "stakes": "Regular season"
+              },
+              "history": [
+                {
+                  "week": 7,
+                  "a": 8,
+                  "b": 9,
+                  "sa": 152.04,
+                  "sb": 123.28,
+                  "phase": "regular",
+                  "season": "2026",
+                  "stakes": "Regular season"
+                }
+              ]
+            },
+            "priority": 6,
+            "reasons": [
+              "Prior series: 1–0 (Quan perspective).",
+              "Closest prior meeting: 28.76 points.",
+              "Quan has won the last 1 meeting(s); Chase has a chance for revenge."
+            ]
+          }
+        ],
         "highlights": [
           "Highest matchup score: Luke (174.78).",
           "Closest game: Sam 137.34 – 128.86 Quan (8.48 margin).",
