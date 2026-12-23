@@ -2,7 +2,7 @@
 
 Latest finalized edition
 
-Source: Sleeper API; archive timestamp: 2026-12-23T15:36:56.576411+00:00.
+Source: Sleeper API; archive timestamp: 2026-12-23T22:54:12.945158+00:00.
 
 Verified mapped identities across seasons only; otherwise season-specific
 
