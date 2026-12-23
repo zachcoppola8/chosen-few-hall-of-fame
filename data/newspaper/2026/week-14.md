@@ -1,8 +1,8 @@
 # The Chosen Few Times — 2026 Week 14 editorial packet
 
-Latest finalized edition
+Captured at the time
 
-Source: Sleeper API; archive timestamp: 2026-12-17T22:22:27.581422+00:00.
+Source: Sleeper API; archive timestamp: 2026-12-19T21:13:29.966417+00:00.
 
 Verified mapped identities across seasons only; otherwise season-specific
 
