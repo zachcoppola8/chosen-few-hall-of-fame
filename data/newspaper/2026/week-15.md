@@ -1,6 +1,6 @@
 # The Chosen Few Times — 2026 Week 15 editorial packet
 
-Latest finalized edition
+Captured at the time
 
 Source: Sleeper API; archive timestamp: 2026-12-23T22:54:12.945158+00:00.
 

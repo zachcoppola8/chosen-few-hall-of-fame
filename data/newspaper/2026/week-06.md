@@ -2,7 +2,7 @@
 
 Reconstructed historical edition
 
-Source: Sleeper API; archive timestamp: 2026-12-23T22:54:12.945158+00:00.
+Source: Sleeper API; archive timestamp: 2026-12-29T15:38:05.358205+00:00.
 
 Verified mapped identities across seasons only; otherwise season-specific
 
