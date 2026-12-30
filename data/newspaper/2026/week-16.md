@@ -2,7 +2,7 @@
 
 Latest finalized edition
 
-Source: Sleeper API; archive timestamp: 2026-12-29T15:38:05.358205+00:00.
+Source: Sleeper API; archive timestamp: 2026-12-30T15:46:29.687135+00:00.
 
 Verified mapped identities across seasons only; otherwise season-specific
 
@@ -62,7 +62,9 @@ Confirmed championship bracket qualification
 
 Upcoming week 17 — matchups are schedule only, not live scores.
 
-- No confirmed upcoming fixtures available. Do not invent a matchup.
+- FEATURED: Zach vs Sam (Championship bracket); intensity 6/100; Ordinary matchup. Prior series: 1–0 (Zach perspective). Closest prior meeting: 22.34 points. Zach has won the last 1 meeting(s); Sam has a chance for revenge. Championship bracket implications.
+
+- Bailey vs Jake (Placement / consolation); intensity 31/100; Ordinary matchup. Prior series: 1–0 (Bailey perspective). Closest prior meeting: 8.30 points. Bailey has won the last 1 meeting(s); Jake has a chance for revenge.
 
 ## Historical storylines
 
@@ -183,6 +185,8 @@ Upcoming week 17 — matchups are schedule only, not live scores.
 - Omar Cooper Jr. (Quan): 16.20
 
 ## Completed transactions
+
+- waiver | Zach | Adds: {"Cade Klubnik": "Zach"} | Drops: {"Geno Smith": "Zach"} | Picks: []
 
 - free_agent | Bailey | Adds: {"Isaac TeSlaa": "Bailey"} | Drops: {} | Picks: []
 
