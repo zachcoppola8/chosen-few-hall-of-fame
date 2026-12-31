@@ -105,6 +105,41 @@ def odds(data,ms,week,seed):
             pf[a]+=sa; pf[b]+=sb; win[a]+=1 if sa>sb else .5 if sa==sb else 0; win[b]+=1 if sb>sa else .5 if sa==sb else 0
         count.update(sorted(ms,key=lambda i:(win[i],pf[i],-i),reverse=True)[:slots])
     return {i:rd(100*count[i]/runs) for i in ms},'Estimated berth probability: 2,000 empirical score-resampling simulations; standard wins/PF tiebreak; not Sleeper odds'
+def championship_status(data, rid, week):
+    """Bracket qualification is not a probability of winning the title.
+    Historical packets must never expose results from after their cutoff.
+    """
+    if week < data['playoff_start'] - 1:
+        return 'Qualification pending'
+    bracket = data.get('bracket', [])
+    slots = {b.get(k) for b in bracket for k in ('t1', 't2') if isinstance(b.get(k), int)}
+    ids = {m['id'] for m in data['managers']}
+    def valid(b):
+        w,l = b.get('w'),b.get('l')
+        if w not in ids or l not in ids or w == l or {w,l} != {b.get('t1'),b.get('t2')}:
+            return False
+        if data.get('playoff_round_type') != 0:
+            return week == data['final_week']
+        if not isinstance(b.get('r'), int):
+            return False
+        gw = data['playoff_start'] + b['r'] - 1
+        return gw <= week and any(g['week'] == gw and g['phase'] != 'regular' and
+            {g['a'],g['b']} == {w,l} and winner(g) == w for g in data['games'])
+    final = next((b for b in bracket if b.get('p') == 1 and valid(b) and b.get('w') == data.get('champion')), None)
+    if final and final['w'] == rid: return 'Champion'
+    if final and final['l'] == rid: return 'Runner-up'
+    if any(b.get('p') in (None,1) and b.get('l') == rid and valid(b) for b in bracket):
+        return 'Eliminated'
+    if rid in slots:
+        if final: return 'Qualified / season complete'
+        if week < data['final_week'] and data.get('playoff_round_type') != 0:
+            return 'Qualified / historical contention unavailable'
+        if week == data['final_week'] and data.get('champion'):
+            return 'Qualified / result unverified'
+        return 'Qualified / in contention'
+    if len(slots) == data.get('playoff_teams') and slots:
+        return 'Did not qualify'
+    return 'Qualification pending'
 def game_text(g,names):
     return f"{names[g['a']]} {g['sa']:.2f} – {g['sb']:.2f} {names[g['b']]}"
 def feed_stories(hist,names):
@@ -150,7 +185,7 @@ def make_packet(db,year,data,week,notes,previous):
     for j,i in enumerate(pr,1):
         m=ms[i]; opp=m['opponents']
         opp_ppg=[ms[o]['ppg'] for o in opp if ms[o]['ppg'] is not None]
-        ranking.append({k:v for k,v in m.items() if k not in ('scores','opponents')}|dict(rank=j,standings_rank=sr.index(i)+1,power_score=score[i],rank_change=prev_rank[i]-j if i in prev_rank else None,playoff_odds=probs.get(i),odds_change=rd(probs[i]-prev_prob[i]) if i in probs and prev_prob.get(i) is not None else None,sos=rd(statistics.mean(opp_ppg)) if opp_ppg else None))
+        ranking.append({k:v for k,v in m.items() if k not in ('scores','opponents')}|dict(rank=j,standings_rank=sr.index(i)+1,power_score=score[i],rank_change=prev_rank[i]-j if i in prev_rank else None,playoff_odds=probs.get(i),odds_change=rd(probs[i]-prev_prob[i]) if i in probs and prev_prob.get(i) is not None else None,sos=rd(statistics.mean(opp_ppg)) if opp_ppg else None,championship_status=championship_status(data,i,week)))
     scored=[g for g in data['games'] if g['week']==week]
     p_rows=data.get('player_weeks',{}).get(str(week),[]); players=[{**p,'manager':names[r['roster']],'roster':r['roster']} for r in p_rows for p in r['players']]
     tx=[{**t,'participants':[names.get(i,str(i)) for i in t.get('rosters',[])],**{f:{data.get('player_names',{}).get(pid,pid):names.get(i,str(i)) for pid,i in (t.get(f) or {}).items()} for f in ('adds','drops')}} for t in data.get('transactions',[]) if t['week']==week]
@@ -173,9 +208,14 @@ def md(packet):
     for g in p['results']: out.append(f"- {g['a_name']} {g['sa']:.2f} – {g['sb']:.2f} {g['b_name']} | {g['stakes']} | Winner: {g['winner']} | Margin {g['margin']:.2f}")
     if not p['results']: out.append('- No head-to-head games in this finalized week.')
     out+=['## Headlines and weekly award candidates']+['- '+s for s in p['highlights']]
-    out+=['## Power rankings / Stock Market / playoff odds','Power index = 60% scoring percentile + 40% win-total percentile among managers; SOS = average season PPG of regular-season opponents played (repeated opponents count). Rank movement compares the previous finalized week.',p['odds_method'],'| Rank | Manager | Record | PF | Power index | Rank change | Playoff berth % | Change (pp) | SOS PPG |','|---:|---|---|---:|---:|---:|---:|---:|---:|']
+    out+=['## Power rankings / Stock Market / playoff odds','Power index = 60% scoring percentile + 40% win-total percentile among managers; SOS = average season PPG of regular-season opponents played (repeated opponents count). Rank movement compares the previous finalized week.',p['odds_method'],'Playoff berth percentage measures qualification, not championship-winning probability. Championship status is separately determined from verified bracket results available at the packet cutoff.','| Rank | Manager | Record | PF | Power index | Rank change | Playoff berth % | Change (pp) | SOS PPG |','|---:|---|---|---:|---:|---:|---:|---:|---:|']
     def f(x,sign=False): return '—' if x is None else f'{x:+g}' if sign else f'{x:g}'
     for r in p['rankings']: out.append(f"| {r['rank']} | {r['name']} | {r['wins']}-{r['losses']}-{r['ties']} | {r['pf']:.2f} | {r['power_score']:.2f} | {f(r['rank_change'],True)} | {f(r['playoff_odds'])} | {f(r['odds_change'],True)} | {f(r['sos'])} |")
+    out+=['## Championship bracket status']
+    if any('championship_status' in r for r in p['rankings']):
+        out += [f"- {r['name']}: {r.get('championship_status','Not captured')}" for r in p['rankings']]
+    else:
+        out.append('Championship status was not recorded in this captured packet. Do not infer it from berth percentages.')
     out+=['## Rivalry Game of the Week and Rivalry Watch',f"Upcoming week {p['next_week']} — matchups are schedule only, not live scores."]
     for j,g in enumerate(p['upcoming']):
         r=g['rivalry']; out.append(f"- {'FEATURED: ' if j==0 else ''}{r['names'][0]} vs {r['names'][1]} ({g.get('stakes',g['phase'])}); intensity {r['intensity']}/100; {r['classification']}. "+' '.join(g['reasons']))
