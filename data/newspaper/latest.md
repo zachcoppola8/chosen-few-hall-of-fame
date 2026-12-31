@@ -1,8 +1,8 @@
-# The Chosen Few Times — 2026 Week 15 editorial packet
+# The Chosen Few Times — 2026 Week 16 editorial packet
 
 Latest finalized edition
 
-Source: Sleeper API; archive timestamp: 2026-12-23T22:54:12.945158+00:00.
+Source: Sleeper API; archive timestamp: 2026-12-30T15:46:29.687135+00:00.
 
 Verified mapped identities across seasons only; otherwise season-specific
 
@@ -10,21 +10,23 @@ Use only recorded results; probabilities are model estimates; commissioner notes
 
 ## Finalized matchups
 
-- Eli 66.62 – 150.40 Nick | Placement / consolation or unverified postseason | Winner: Nick | Margin 83.78
+- Zach 172.58 – 101.60 Jake | Championship elimination | Winner: Zach | Margin 70.98
 
-- Stephen 155.18 – 174.78 Luke | Placement / consolation or unverified postseason | Winner: Luke | Margin 19.60
+- Eli 108.82 – 108.66 Stephen | Placement / consolation or unverified postseason | Winner: Eli | Margin 0.16
 
-- Jake 139.20 – 122.96 Chase | Championship elimination | Winner: Jake | Margin 16.24
+- Bailey 102.38 – 106.30 Sam | Championship elimination | Winner: Sam | Margin 3.92
 
-- Sam 137.34 – 128.86 Quan | Championship elimination | Winner: Sam | Margin 8.48
+- Nick 92.04 – 128.56 Luke | Placement / consolation or unverified postseason | Winner: Luke | Margin 36.52
+
+- Quan 102.14 – 113.40 Chase | Placement / consolation or unverified postseason | Winner: Chase | Margin 11.26
 
 ## Headlines and weekly award candidates
 
-- Highest matchup score: Luke (174.78).
+- Highest matchup score: Zach (172.58).
 
-- Closest game: Sam 137.34 – 128.86 Quan (8.48 margin).
+- Closest game: Eli 108.82 – 108.66 Stephen (0.16 margin).
 
-- Largest margin: Eli 66.62 – 150.40 Nick (83.78).
+- Largest margin: Zach 172.58 – 101.60 Jake (70.98).
 
 ## Power rankings / Stock Market / playoff odds
 
@@ -58,21 +60,15 @@ Confirmed championship bracket qualification
 
 ## Rivalry Game of the Week and Rivalry Watch
 
-Upcoming week 16 — matchups are schedule only, not live scores.
+Upcoming week 17 — matchups are schedule only, not live scores.
 
-- FEATURED: Zach vs Jake (Championship bracket); intensity 24/100; Ordinary matchup. Prior series: 0–2 (Zach perspective). Closest prior meeting: 0.32 points. Jake has won the last 2 meeting(s); Zach has a chance for revenge. Championship bracket implications.
+- FEATURED: Zach vs Sam (Championship bracket); intensity 6/100; Ordinary matchup. Prior series: 1–0 (Zach perspective). Closest prior meeting: 22.34 points. Zach has won the last 1 meeting(s); Sam has a chance for revenge. Championship bracket implications.
 
-- Bailey vs Sam (Championship bracket); intensity 24/100; Ordinary matchup. Prior series: 0–2 (Bailey perspective). Closest prior meeting: 0.68 points. Sam has won the last 2 meeting(s); Bailey has a chance for revenge. Championship bracket implications.
-
-- Eli vs Stephen (Placement / consolation); intensity 37/100; Building rivalry. Prior series: 1–1 (Eli perspective). Closest prior meeting: 15.10 points. Stephen has won the last 1 meeting(s); Eli has a chance for revenge.
-
-- Nick vs Luke (Placement / consolation); intensity 6/100; Ordinary matchup. Prior series: 1–0 (Nick perspective). Closest prior meeting: 17.94 points. Nick has won the last 1 meeting(s); Luke has a chance for revenge.
-
-- Quan vs Chase (Placement / consolation); intensity 6/100; Ordinary matchup. Prior series: 1–0 (Quan perspective). Closest prior meeting: 28.76 points. Quan has won the last 1 meeting(s); Chase has a chance for revenge.
+- Bailey vs Jake (Placement / consolation); intensity 31/100; Ordinary matchup. Prior series: 1–0 (Bailey perspective). Closest prior meeting: 8.30 points. Bailey has won the last 1 meeting(s); Jake has a chance for revenge.
 
 ## Historical storylines
 
-- The Heartbreakers: 2026 Week 5: Eli 115.38 – 115.08 Nick. Margin 0.30.
+- The Heartbreakers: 2026 Week 16: Eli 108.82 – 108.66 Stephen. Margin 0.16.
 
 - The biggest statement: 2026 Week 2: Nick 45.64 – 160.34 Quan. Margin 114.70.
 
@@ -92,13 +88,15 @@ Upcoming week 16 — matchups are schedule only, not live scores.
 
 - Revenge delivered: Stephen reversed their prior result against Chase in 2026 Week 11.
 
-- The Boogeyman: Bailey vs Sam — Sam has won 2 consecutive meetings.
+- The Boogeyman: Bailey vs Sam — Sam has won 3 consecutive meetings.
+
+- Unfinished business: 2026 Week 16: Sam eliminated Bailey from the championship bracket.
 
 - Revenge delivered: Nick reversed their prior result against Quan in 2026 Week 11.
 
 - The Boogeyman: Zach vs Bailey — Zach has won 2 consecutive meetings.
 
-- Revenge delivered: Stephen reversed their prior result against Eli in 2026 Week 12.
+- Revenge delivered: Eli reversed their prior result against Stephen in 2026 Week 16.
 
 - Revenge delivered: Nick reversed their prior result against Jake in 2026 Week 12.
 
@@ -118,7 +116,9 @@ Upcoming week 16 — matchups are schedule only, not live scores.
 
 - Revenge delivered: Jake reversed their prior result against Sam in 2026 Week 13.
 
-- The Boogeyman: Zach vs Jake — Jake has won 2 consecutive meetings.
+- Revenge delivered: Zach reversed their prior result against Jake in 2026 Week 16.
+
+- Unfinished business: 2026 Week 16: Zach eliminated Jake from the championship bracket.
 
 - Revenge delivered: Nick reversed their prior result against Eli in 2026 Week 15.
 
@@ -130,6 +130,10 @@ Upcoming week 16 — matchups are schedule only, not live scores.
 
 - Revenge delivered: Luke reversed their prior result against Stephen in 2026 Week 15.
 
+- Revenge delivered: Chase reversed their prior result against Quan in 2026 Week 16.
+
+- Revenge delivered: Luke reversed their prior result against Nick in 2026 Week 16.
+
 - Revenge delivered: Jake reversed their prior result against Chase in 2026 Week 15.
 
 - Unfinished business: 2026 Week 15: Jake eliminated Chase from the championship bracket.
@@ -138,51 +142,57 @@ Upcoming week 16 — matchups are schedule only, not live scores.
 
 ### Starting lineup leaders
 
-- Tetairoa McMillan (Stephen): 34.10
+- George Pickens (Eli): 31.30
 
-- Josh Allen (Luke): 33.54
+- Jaxon Smith-Njigba (Chase): 27.20
 
-- Caleb Williams (Nick): 32.54
+- Pat Bryant (Zach): 27.10
 
-- Bryce Young (Stephen): 30.50
+- Josh Allen (Luke): 26.14
 
-- DJ Moore (Nick): 29.30
+- Ashton Jeanty (Zach): 25.70
 
-- Fernando Mendoza (Nick): 28.96
+- Garrett Wilson (Luke): 25.60
 
-- Christian McCaffrey (Jake): 28.20
+- Jahmyr Gibbs (Zach): 24.40
 
-- Jordan Love (Chase): 27.30
+- Khalil Shakir (Sam): 23.30
 
-- Ja'Marr Chase (Bailey): 27.10
+- Isaiah Likely (Zach): 22.60
 
-- Chuba Hubbard (Sam): 26.00
+- Sean Tucker (Zach): 21.90
 
 ### Bench scoring leaders
 
-- Jahmyr Gibbs (Zach): 30.20
+- Caleb Douglas (Nick): 26.00
 
-- Dak Prescott (Sam): 28.04
+- Emeka Egbuka (Eli): 22.90
 
-- Bo Nix (Chase): 23.04
+- D'Andre Swift (Luke): 22.00
 
-- Joe Milton (Nick): 22.80
+- Antonio Williams (Eli): 21.30
 
-- Pat Bryant (Zach): 21.40
+- Braelon Allen (Bailey): 20.00
 
-- Sean Tucker (Zach): 21.30
+- Marvin Harrison Jr. (Chase): 18.60
 
-- Braelon Allen (Bailey): 20.60
+- Bo Nix (Chase): 18.44
 
-- Harrison Wallace III (Zach): 19.40
+- Dalton Kincaid (Bailey): 18.10
 
-- Tony Pollard (Bailey): 17.80
+- Justice Hill (Sam): 17.30
 
-- Kyle Pitts Sr. (Quan): 17.70
+- Omar Cooper Jr. (Quan): 16.20
 
 ## Completed transactions
 
-- free_agent | Zach | Adds: {"Harrison Wallace III": "Zach"} | Drops: {"Ryan Flournoy": "Zach"} | Picks: []
+- waiver | Zach | Adds: {"Cade Klubnik": "Zach"} | Drops: {"Geno Smith": "Zach"} | Picks: []
+
+- free_agent | Bailey | Adds: {"Isaac TeSlaa": "Bailey"} | Drops: {} | Picks: []
+
+- free_agent | Sam | Adds: {"Justice Hill": "Sam"} | Drops: {"Rachaad White": "Sam"} | Picks: []
+
+- free_agent | Sam | Adds: {"Elic Ayomanor": "Sam"} | Drops: {"Konata Mumpfield": "Sam"} | Picks: []
 
 ## Commissioner notes and context
 
